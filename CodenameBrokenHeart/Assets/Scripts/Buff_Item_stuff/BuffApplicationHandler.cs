@@ -19,9 +19,6 @@ public class BuffApplicationHandler : MonoBehaviour
     {
         SetBonuses();
         player = GetComponent<Player>();
-
-        
-
     }
 
 
@@ -82,7 +79,7 @@ public class BuffApplicationHandler : MonoBehaviour
         }
     }
 
-    void ApplyBonusToStats()
+    public void ApplyBonusToStats()
     {
         player.health.maxHealthTotal += healthBonusTotal;
         player.speed += speedBonusTotal;
