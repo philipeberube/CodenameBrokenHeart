@@ -21,7 +21,7 @@ public class Player : MonoBehaviour
 
     [SerializeField] public SpriteRenderer spriteRenderer;
     [SerializeField] public Animator animator;
-    [SerializeField] public float speed = 280f;
+    [SerializeField] public float speed = 5f;
     [SerializeField] public PlayerHealth health;
     [SerializeField] public DamageDealer attack;
     [SerializeField] public List<BuffItem> plateInventory;
@@ -48,7 +48,7 @@ public class Player : MonoBehaviour
         if (Time.time >= nextAnimOcc)
         {
             isTransitionMuted = false;
-            speed = 280f;
+            speed = 5f;
 
         }
 
@@ -80,7 +80,7 @@ public class Player : MonoBehaviour
 
         if (input2 == 0 && isTransitionMuted)
         {
-            speed = 200f;
+            speed = 3f;
         }
 
         if (input == 0 && isGrounded)
@@ -93,11 +93,11 @@ public class Player : MonoBehaviour
         }
         if (Input.GetKey(KeyCode.RightArrow))
         {
-            rb.linearVelocity = new Vector2(speed * Time.deltaTime, rb.linearVelocityY);
+            rb.linearVelocity = new Vector2(speed, rb.linearVelocityY);
         }
         if (Input.GetKey(KeyCode.LeftArrow))
         {
-            rb.linearVelocity = new Vector2(-speed * Time.deltaTime, rb.linearVelocityY);
+            rb.linearVelocity = new Vector2(-speed, rb.linearVelocityY);
         }
 
 
