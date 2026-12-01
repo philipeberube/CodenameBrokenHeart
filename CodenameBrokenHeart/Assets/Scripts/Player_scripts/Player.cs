@@ -21,7 +21,7 @@ public class Player : MonoBehaviour
 
     [SerializeField] public SpriteRenderer spriteRenderer;
     [SerializeField] public Animator animator;
-    [SerializeField] public float speed = 3f;
+    [SerializeField] public float speed = 200f;
     [SerializeField] public PlayerHealth health;
     [SerializeField] public DamageDealer attack;
     [SerializeField] public List<BuffItem> plateInventory;
@@ -48,7 +48,7 @@ public class Player : MonoBehaviour
         if (Time.time >= nextAnimOcc)
         {
             isTransitionMuted = false;
-            speed = 4f;
+            speed = 200f;
 
         }
 
@@ -76,28 +76,40 @@ public class Player : MonoBehaviour
         float input = Input.GetAxisRaw("Horizontal");
         float input2 = rb.linearVelocityY;
 
+        
+
         if (input2 == 0 && isTransitionMuted)
         {
-            speed = 1f;
+            speed = 120f;
         }
 
+        if (input == 0 && isGrounded)
+        {
+            rb.linearVelocity += new Vector2(-5 * rb.linearVelocityX * Time.deltaTime, 0);
+        }
+        else if (input == 0)
+        {
+            rb.linearVelocity += new Vector2(-rb.linearVelocityX * Time.deltaTime, 0);
+        }
         if (Input.GetKey(KeyCode.RightArrow))
         {
-            transformComponent.position += new Vector3(speed * Time.deltaTime, 0, 0);
+            rb.linearVelocity = new Vector2(speed * Time.deltaTime, rb.linearVelocityY);
         }
         if (Input.GetKey(KeyCode.LeftArrow))
         {
-            transformComponent.position -= new Vector3(speed * Time.deltaTime, 0, 0);
-        }
-        if (Input.GetKey(KeyCode.UpArrow))
-        {
-            transformComponent.position += new Vector3(0, speed * Time.deltaTime, 0);
-        }
-        if (Input.GetKey(KeyCode.DownArrow))
-        {
-            transformComponent.position -= new Vector3(0, speed * Time.deltaTime, 0);
+            rb.linearVelocity = new Vector2(-speed * Time.deltaTime, rb.linearVelocityY);
         }
 
+
+        //if (Input.GetKey(KeyCode.UpArrow))
+        //{
+        //    transformComponent.position += new Vector3(0, speed * Time.deltaTime, 0);
+        //}
+        //if (Input.GetKey(KeyCode.DownArrow))
+        //{
+        //    transformComponent.position -= new Vector3(0, speed * Time.deltaTime, 0);
+        //}
+        
 
         if (input2 != 0 && !isTransitionMuted)
         {
