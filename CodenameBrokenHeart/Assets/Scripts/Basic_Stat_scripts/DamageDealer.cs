@@ -8,9 +8,9 @@ public class DamageDealer : MonoBehaviour
     [SerializeField] public Collider2D dmgCol;
     
 
-    void OnTriggerEnter2D(Collider2D other)
-    {
-        Health health = other.GetComponent<Health>();
-        health.TakeDamage(RNG.Instance.Next(minDmg, maxDmg + 1));
-    }
+    //void OnTriggerEnter2D(Collider2D other)
+    //{
+    //    Health health = other.GetComponent<Health>();
+    //    health.TakeDamage(RNG.Instance.Next(minDmg, maxDmg + 1));
+    //}
 }

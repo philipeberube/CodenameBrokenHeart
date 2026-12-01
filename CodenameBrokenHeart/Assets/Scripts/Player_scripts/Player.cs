@@ -83,14 +83,14 @@ public class Player : MonoBehaviour
             speed = 200f;
         }
 
-        if (input == 0 && isGrounded)
-        {
-            rb.linearVelocity += new Vector2(-5 * rb.linearVelocityX * Time.deltaTime, 0);
-        }
-        else if (input == 0)
-        {
-            rb.linearVelocity += new Vector2(-rb.linearVelocityX * Time.deltaTime, 0);
-        }
+        //if (input == 0 && isGrounded)
+        //{
+        //    rb.linearVelocity += new Vector2(-5 * rb.linearVelocityX * Time.deltaTime, 0);
+        //}
+        //else if (input == 0)
+        //{
+        //    rb.linearVelocity += new Vector2(-rb.linearVelocityX * Time.deltaTime, 0);
+        //}
         if (Input.GetKey(KeyCode.RightArrow))
         {
             rb.linearVelocity = new Vector2(speed * Time.deltaTime, rb.linearVelocityY);

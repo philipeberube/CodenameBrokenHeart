@@ -55605,7 +55605,7 @@ MonoBehaviour:
   startPos: 0
   length: 0
   cam: {fileID: 1312866069}
-  parallaxEffect: 0
+  parallaxEffect: 0.5
 --- !u!212 &1806521103
 SpriteRenderer:
   serializedVersion: 3
