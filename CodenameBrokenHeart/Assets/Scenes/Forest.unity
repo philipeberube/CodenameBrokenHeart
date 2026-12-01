@@ -497,7 +497,7 @@ Transform:
   m_GameObject: {fileID: 22722219}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.5, y: -8.4, z: 0}
+  m_LocalPosition: {x: 4.5, y: -4.16, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -519,7 +519,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
   startPos: 0
   length: 0
-  cam: {fileID: 1312866069}
+  cam: {fileID: 221892480}
   parallaxEffect: 0.2
 --- !u!212 &22722222
 SpriteRenderer:
@@ -630,7 +630,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
   startPos: 0
   length: 0
-  cam: {fileID: 1312866069}
+  cam: {fileID: 221892480}
   parallaxEffect: 0.2
 --- !u!212 &72031441
 SpriteRenderer:
@@ -1361,7 +1361,7 @@ MonoBehaviour:
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
-  FollowOffset: {x: 0, y: -0.6760607, z: -10}
+  FollowOffset: {x: 0, y: 0, z: -10}
 --- !u!114 &221892482
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1414,7 +1414,7 @@ Transform:
   m_GameObject: {fileID: 221892480}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -237.9, y: -3.5760608, z: -10}
+  m_LocalPosition: {x: -237.9, y: -2.9, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1561,7 +1561,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
   startPos: 0
   length: 0
-  cam: {fileID: 1312866069}
+  cam: {fileID: 221892480}
   parallaxEffect: 0
 --- !u!212 &251133616
 SpriteRenderer:
@@ -3192,7 +3192,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
   startPos: 0
   length: 0
-  cam: {fileID: 1312866069}
+  cam: {fileID: 221892480}
   parallaxEffect: 0.1
 --- !u!212 &393001983
 SpriteRenderer:
@@ -4338,7 +4338,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
   startPos: 0
   length: 0
-  cam: {fileID: 1312866069}
+  cam: {fileID: 221892480}
   parallaxEffect: 0.15
 --- !u!212 &501109862
 SpriteRenderer:
@@ -4541,7 +4541,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
   startPos: 0
   length: 0
-  cam: {fileID: 1312866069}
+  cam: {fileID: 221892480}
   parallaxEffect: 0.2
 --- !u!212 &505213200
 SpriteRenderer:
@@ -51000,7 +51000,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
   startPos: 0
   length: 0
-  cam: {fileID: 1312866069}
+  cam: {fileID: 221892480}
   parallaxEffect: 0.1
 --- !u!212 &1132280081
 SpriteRenderer:
@@ -52066,7 +52066,7 @@ Transform:
   m_GameObject: {fileID: 1312866069}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -237.9, y: -3.5760608, z: -10}
+  m_LocalPosition: {x: -237.9, y: -2.9, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -55062,7 +55062,7 @@ Transform:
   m_GameObject: {fileID: 1663093475}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.5, y: -8.1, z: 0}
+  m_LocalPosition: {x: 4.5, y: -5.41, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -55084,8 +55084,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
   startPos: 0
   length: 0
-  cam: {fileID: 1312866069}
-  parallaxEffect: 0.4
+  cam: {fileID: 221892480}
+  parallaxEffect: 1
 --- !u!212 &1663093478
 SpriteRenderer:
   serializedVersion: 3
@@ -55582,7 +55582,7 @@ Transform:
   m_GameObject: {fileID: 1806521100}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.5, y: -8.5, z: 0}
+  m_LocalPosition: {x: 30, y: -8.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -55602,10 +55602,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9ee0ac8d4733e9429eb015794807e96, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
-  startPos: 0
+  startPos: 20
   length: 0
-  cam: {fileID: 1312866069}
-  parallaxEffect: 0.5
+  cam: {fileID: 221892480}
+  parallaxEffect: 0.4
 --- !u!212 &1806521103
 SpriteRenderer:
   serializedVersion: 3
@@ -55653,7 +55653,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1138136841
   m_SortingLayer: 0
-  m_SortingOrder: -13
+  m_SortingOrder: -15
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7326165300956180997, guid: ca0a7d4bb5fba634d9831d7496296c2c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -56832,7 +56832,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
   startPos: 0
   length: 0
-  cam: {fileID: 1312866069}
+  cam: {fileID: 221892480}
   parallaxEffect: 1
 --- !u!212 &1903528460
 SpriteRenderer:
@@ -59091,7 +59091,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackgroundController
   startPos: 0
   length: 0
-  cam: {fileID: 1312866069}
+  cam: {fileID: 221892480}
   parallaxEffect: 1
 --- !u!212 &2140521104
 SpriteRenderer:
