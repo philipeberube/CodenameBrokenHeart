@@ -10,7 +10,7 @@ public class BackgroundController : MonoBehaviour
         startPos = transform.position.x;
         length = GetComponent<SpriteRenderer>().bounds.size.x;
     }
-    private void FixedUpdate()
+    private void LateUpdate()
     {
         float distance = cam.transform.position.x * parallaxEffect; // 0 = movement with cam || 1 = wont move || 0.5 = half
         float movement = cam.transform.position.x * (1 - parallaxEffect);
