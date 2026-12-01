@@ -10,7 +10,7 @@ public class Health : MonoBehaviour
     [SerializeField] public int currentHealth;
     [SerializeField] public bool isDead = false;
     [SerializeField] UnityEvent onDeath;
-    [SerializeField] UnityEvent onTakeDamage;
+    [SerializeField] protected UnityEvent onTakeDamage;
 
 
     void Start()
@@ -32,10 +32,16 @@ public class Health : MonoBehaviour
         }
     }*/
 
-    public void TakeDamage(int dmg)
+    public virtual void TakeDamage(int dmg)
     {
         this.currentHealth -= dmg;
         onTakeDamage.Invoke();
+
+        if (currentHealth == 0)
+        {
+            isDead = true;
+            
+        }
 
     }
     protected virtual void Die()

@@ -6,6 +6,9 @@ TagManager:
   tags:
   - DropZone
   - Sloth
+  - backgrounds
+  - cameras
+  - Wasp
   layers:
   - Default
   - TransparentFX
