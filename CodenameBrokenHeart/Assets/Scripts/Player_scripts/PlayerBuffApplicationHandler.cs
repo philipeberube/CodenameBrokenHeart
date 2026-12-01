@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System;
 using UnityEngine;
 
-public class BuffApplicationHandler : MonoBehaviour
+public class PlayerBuffApplicationHandler : MonoBehaviour
 {
 
     [SerializeField] List<BuffItem> appliedBuffs = new List<BuffItem>();
@@ -74,9 +74,12 @@ public class BuffApplicationHandler : MonoBehaviour
                         damageBonusTotal += Convert.ToInt32(b.buffAmt);
                         break;
                 }
+
+                b.isAlreadyAdded = true;
             }
 
         }
+
     }
 
     public void ApplyBonusToStats()

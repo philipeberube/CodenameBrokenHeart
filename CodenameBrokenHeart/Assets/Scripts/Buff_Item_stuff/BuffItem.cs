@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class BuffItem : MonoBehaviour
 {
+    [SerializeField] public BuffApplicationHandling buffHandler;
     [SerializeField] public int id;
     [SerializeField] public float buffAmt;
     [SerializeField] DropZoneObjectHandler dzh;

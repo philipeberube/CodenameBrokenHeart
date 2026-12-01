@@ -9,6 +9,7 @@ public class DraggableObj : MonoBehaviour
     public bool isDrag;
     [SerializeField] public Vector3 ogPos;
     [SerializeField] DropZoneObjectHandler dropZoneHandler;
+    [SerializeField] BuffItem buff;
 
     void Awake()
     {
@@ -77,6 +78,7 @@ public class DraggableObj : MonoBehaviour
             if (dropZoneHandler.CheckValidDrop())
             {
                 ogPos = this.gameObject.transform.position;
+                buff.isApplied = true;
                 Debug.Log("Collision was triggered and read as valid");
             }
             else
@@ -96,6 +98,7 @@ public class DraggableObj : MonoBehaviour
     }
     public void OnTriggerExit2D(Collider2D other)
     {
+        buff .isApplied = false;
         //this.gameObject.transform.position = ogPos;
 
     }
