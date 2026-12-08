@@ -1,3 +1,4 @@
+using Assets.Scripts.Basic_Stat_scripts;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -5,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using UnityEngine;
 
-public class Player : MonoBehaviour
+public class Player : MonoBehaviour, IUpdateStats
 {
     [SerializeField] private float jumpForce = 5f;
     [SerializeField] private float jumpCooldown = 0f;
@@ -22,9 +23,11 @@ public class Player : MonoBehaviour
     [SerializeField] public SpriteRenderer spriteRenderer;
     [SerializeField] public Animator animator;
     [SerializeField] public float speed = 200f;
+    [SerializeField] public float actualSpeed;
     [SerializeField] public PlayerHealth health;
-    [SerializeField] public DamageDealer attack;
-    [SerializeField] public List<BuffItem> plateInventory;
+    [SerializeField] public PlayerDamageDealer attack;
+    [SerializeField] public Inventory inventory;
+    [SerializeField] public PlayerBuffApplicationHandler buffApplicationHandler;
     [SerializeField] private Transform transformComponent;
     [SerializeField] public Rigidbody2D rb;
 
@@ -42,6 +45,7 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        
         animator.SetBool("isBrawl", false);
         animator.SetBool("isAA", false);
 
@@ -49,7 +53,7 @@ public class Player : MonoBehaviour
         {
             isTransitionMuted = false;
             speed = 200f;
-
+            RecalculateStat();
         }
 
 
@@ -80,7 +84,10 @@ public class Player : MonoBehaviour
 
         if (input2 == 0 && isTransitionMuted)
         {
-            speed = 120f;
+            float tempSpeed = actualSpeed / 0.4f;
+            
+            actualSpeed = tempSpeed;
+            //speed = 120f;
         }
 
         if (input == 0 && isGrounded)
@@ -93,11 +100,13 @@ public class Player : MonoBehaviour
         }
         if (Input.GetKey(KeyCode.RightArrow))
         {
-            rb.linearVelocity = new Vector2(speed * Time.deltaTime, rb.linearVelocityY);
+
+            //changed speed here to actualSpeed: speed is being used as a reference for the base number while actual speed includes bonused
+            rb.linearVelocity = new Vector2(actualSpeed * Time.deltaTime, rb.linearVelocityY);
         }
         if (Input.GetKey(KeyCode.LeftArrow))
         {
-            rb.linearVelocity = new Vector2(-speed * Time.deltaTime, rb.linearVelocityY);
+            rb.linearVelocity = new Vector2(-actualSpeed * Time.deltaTime, rb.linearVelocityY);
         }
 
 
@@ -154,6 +163,7 @@ public class Player : MonoBehaviour
         }
         //HandleMovement();
     }
+
 
     void FixedUpdate()
     {
@@ -223,6 +233,11 @@ public class Player : MonoBehaviour
 
         }
 
+    }
+
+    public void RecalculateStat()
+    {
+        this.actualSpeed = this.speed + this.inventory.speedBonus;
     }
 
 

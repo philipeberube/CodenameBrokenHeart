@@ -6,7 +6,7 @@ public class Health : MonoBehaviour
 {
 
 
-    [SerializeField] public int maximumHealth = 5; //for player: this will be used as a baseline as default health amt
+    [SerializeField] public int maximumBaseHealth = 5; //for player: this will be used as a baseline as default health amt
     [SerializeField] public int currentHealth;
     [SerializeField] public bool isDead = false;
     [SerializeField] UnityEvent onDeath;
@@ -15,7 +15,7 @@ public class Health : MonoBehaviour
 
     void Start()
     {
-        currentHealth = maximumHealth;
+        currentHealth = maximumBaseHealth;
     }
 
     /*

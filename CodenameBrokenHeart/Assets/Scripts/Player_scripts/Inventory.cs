@@ -5,11 +5,12 @@ using System.Collections.Generic;
 public class Inventory : MonoBehaviour
 {
 
-    public int healthBonus;
-    public int damageBonus;
-    public float speedBonus;
-    public List<BuffItem> ownedItms;
-    public List<BuffItem> equippedBuffs;
+    [SerializeField] public int healthBonus;
+    [SerializeField] public int damageBonus;
+    [SerializeField] public float speedBonus;
+    
+    [SerializeField] public List<BuffItem> ownedItems;
+    [SerializeField] public List<BuffItem> equippedBuffs;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -17,15 +18,17 @@ public class Inventory : MonoBehaviour
         
     }
 
-    void CollectItem()
+    void CollectItem(BuffItem buffItem)
     {
-        
+        ownedItems.Add(buffItem);
+        Instantiate(buffItem);
     }
 
-    void EquipItem()
+    void EquipItem(BuffItem buffItem)
     {
-
+        equippedBuffs.Add(buffItem);
     }
+
     // Update is called once per frame
     void Update()
     {

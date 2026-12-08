@@ -1,6 +1,7 @@
+using Assets.Scripts.Basic_Stat_scripts;
 using UnityEngine;
 
-public class PlayerHealth : Health
+public class PlayerHealth : Health, IUpdateStats
 {
     [SerializeField] public int maxHealthTotal; //Max health + buffs
 
@@ -9,9 +10,20 @@ public class PlayerHealth : Health
         currentHealth += healingAmt;
     }
 
+    public void RecalculateStat()
+    {
+        maxHealthTotal = maxHealthTotal + this.gameObject.GetComponent<Player>().inventory.healthBonus;
+    }
+
     protected override void Die()
     {
         base.Die();
+        //Change Scene to gameover scene --> main menu 
 
+    }
+
+    private void Update()
+    {
+        RecalculateStat();
     }
 }
