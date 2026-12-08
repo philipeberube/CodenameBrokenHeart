@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class BuffItem : MonoBehaviour
 {
+    [SerializeField] public PlayerBuffApplicationHandler buffHandler;
     [SerializeField] public int id;
     [SerializeField] public float buffAmt;
     [SerializeField] DropZoneObjectHandler dzh;
     [SerializeField] public bool isApplied;
-    [SerializeField] public bool isAlreadyAdded;
 
     public BuffItemType type;
 
