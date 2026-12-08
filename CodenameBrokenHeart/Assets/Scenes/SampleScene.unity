@@ -3122,6 +3122,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44c6cde08a95cf24c98f65e4183ad8d6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bear
+  speed: 3
+  range: 5
+  isTransitionMuted: 0
+  attackColliders:
+  - {fileID: 1775630421}
 --- !u!1 &1714867275
 GameObject:
   m_ObjectHideFlags: 0
