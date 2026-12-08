@@ -6738,10 +6738,13 @@ GameObject:
   - component: {fileID: 688762430}
   - component: {fileID: 688762429}
   - component: {fileID: 688762428}
+  - component: {fileID: 688762436}
   - component: {fileID: 688762427}
   - component: {fileID: 688762426}
   - component: {fileID: 688762425}
   - component: {fileID: 688762424}
+  - component: {fileID: 688762435}
+  - component: {fileID: 688762434}
   m_Layer: 0
   m_Name: player
   m_TagString: Player
@@ -6761,11 +6764,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 49d9c6e38132d7c48bd7469d17596190, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BuffApplicationHandler
-  appliedBuffs: []
-  player: {fileID: 0}
-  healthBonusTotal: 0
-  speedBonusTotal: 0
-  damageBonusTotal: 0
 --- !u!114 &688762425
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6778,9 +6776,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f9609a279252144e9c16ec17916b94b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageDealer
-  maxDmg: 0
-  minDmg: 0
-  dmgCol: {fileID: 0}
+  maxDmg: 1
+  minDmg: 2
+  dmgCol: {fileID: 688762431}
 --- !u!114 &688762426
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6793,7 +6791,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d5239eff47ffd64d837049a106f8eff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  maximumHealth: 5
+  maximumBaseHealth: 5
   currentHealth: 0
   isDead: 0
   onDeath:
@@ -6815,8 +6813,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a41fe69ac1489e24f869eafcd7bab42a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maximumHealth: 5
-  currentHealth: 0
+  maximumBaseHealth: 5
+  currentHealth: 5
   isDead: 0
   onDeath:
     m_PersistentCalls:
@@ -6900,9 +6898,11 @@ MonoBehaviour:
   spriteRenderer: {fileID: 688762432}
   animator: {fileID: 688762428}
   speed: 7
-  health: {fileID: 0}
-  attack: {fileID: 0}
-  plateInventory: []
+  actualSpeed: 0
+  health: {fileID: 688762426}
+  attack: {fileID: 688762436}
+  inventory: {fileID: 688762435}
+  buffApplicationHandler: {fileID: 688762434}
   transformComponent: {fileID: 688762433}
   rb: {fileID: 0}
   attackColliders:
@@ -7033,6 +7033,55 @@ Transform:
   - {fileID: 1886530704}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &688762434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 688762423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41061cd83db31af4c94c945ec3eeb30c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBuffApplicationHandler
+  dropZoneHandler: {fileID: 0}
+  inventory: {fileID: 688762435}
+  player: {fileID: 688762430}
+--- !u!114 &688762435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 688762423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cdc570454c03b249a6b68b8a0b85401, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inventory
+  healthBonus: 0
+  damageBonus: 0
+  speedBonus: 0
+  ownedItems: []
+  equippedBuffs: []
+--- !u!114 &688762436
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 688762423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61480134f60f7844ba9a6aaf52a47767, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDamageDealer
+  maxDmg: 1
+  minDmg: 2
+  dmgCol: {fileID: 688762431}
+  maxDmgTotal: 0
+  player: {fileID: 688762430}
 --- !u!1 &706206661
 GameObject:
   m_ObjectHideFlags: 0
