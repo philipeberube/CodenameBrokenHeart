@@ -9,6 +9,7 @@ TagManager:
   - backgrounds
   - cameras
   - Wasp
+  - Bear
   layers:
   - Default
   - TransparentFX
