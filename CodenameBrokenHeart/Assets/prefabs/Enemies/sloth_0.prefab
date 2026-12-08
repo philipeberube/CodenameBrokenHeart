@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 2664785720521611018}
   - component: {fileID: -2763416856450905530}
   - component: {fileID: 2910769060722227201}
+  - component: {fileID: 7680896210037209230}
   m_Layer: 6
   m_Name: sloth_0
   m_TagString: Sloth
@@ -373,3 +374,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 4.6, y: 5.52}
   m_EdgeRadius: 0
+--- !u!114 &7680896210037209230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4402566741496778719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f9609a279252144e9c16ec17916b94b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamageDealer
+  maxDmg: 1
+  minDmg: 1
+  dmgCol: {fileID: 2910769060722227201}
