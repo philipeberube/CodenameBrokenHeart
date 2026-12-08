@@ -84,7 +84,7 @@ public class Player : MonoBehaviour, IUpdateStats
 
         if (input2 == 0 && isTransitionMuted)
         {
-            float tempSpeed = actualSpeed / 0.4f;
+            float tempSpeed = actualSpeed ;
             
             actualSpeed = tempSpeed;
             //speed = 120f;
