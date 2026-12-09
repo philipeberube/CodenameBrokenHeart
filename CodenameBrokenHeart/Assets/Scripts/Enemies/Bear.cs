@@ -59,7 +59,7 @@ public class Bear : MonoBehaviour
         }
 
 
-        input2 = rb.linearVelocityY;
+        input2 = rb.linearVelocityX;
 
         if (input2 != 0)
         {
@@ -188,8 +188,8 @@ public class Bear : MonoBehaviour
                 faceRight = false;
             }
 
+            rb.constraints = RigidbodyConstraints2D.None;
 
-            
 
 
         }
