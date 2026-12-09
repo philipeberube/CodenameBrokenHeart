@@ -1,3 +1,5 @@
+using System.Collections;
+using System.Diagnostics.CodeAnalysis;
 using UnityEngine;
 using UnityEngine.LowLevel;
 
@@ -10,13 +12,17 @@ public class Bear : MonoBehaviour
     Rigidbody2D rb;
     Transform bearLoc;
     Transform playerLoc;
-    [SerializeField] float range = 5f;
+    [SerializeField] float range = 1f;
     float distanceToPlayer;
     float nextAnimOcc = 0f;
     [SerializeField] public bool isTransitionMuted = false;
     Animator animator;
 
+    bool faceRight = true;
+
     [SerializeField] public Collider2D[] attackColliders;
+
+    float input2;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -37,6 +43,8 @@ public class Bear : MonoBehaviour
 
         }
 
+        StartCoroutine(turn());
+
 
     }
 
@@ -51,6 +59,16 @@ public class Bear : MonoBehaviour
         }
 
 
+        input2 = rb.linearVelocityY;
+
+        if (input2 != 0)
+        {
+            animator.SetBool("isRunning", true);
+        }
+        else
+        {
+            animator.SetBool("isRunning", false);
+        }
 
 
 
@@ -61,12 +79,42 @@ public class Bear : MonoBehaviour
         {
             attack();
         }
+        else if (!isTransitionMuted)
+        {
+            move();
+        }
 
 
 
 
+    }
+
+
+    void move()
+    {
 
         
+
+
+        if (playerLoc.position.x > bearLoc.position.x && faceRight)
+        {
+            rb.linearVelocity = new Vector2(speed, rb.linearVelocityY);
+        }
+        else if (playerLoc.position.x < bearLoc.position.x && !faceRight)
+        {
+            rb.linearVelocity = new Vector2(-speed, rb.linearVelocityY);
+        }
+
+        if (input2 != 0)
+        {
+            animator.SetBool("isRunning", true);
+        }
+        else
+        {
+            animator.SetBool("isRunning", false);
+        }
+
+
     }
 
 
@@ -77,8 +125,9 @@ public class Bear : MonoBehaviour
 
         animator.Play("bearBrawl");
         isTransitionMuted = true;
-        nextAnimOcc = Time.time + 0.5f;
-        LaunchAttack(attackColliders[0]);
+        nextAnimOcc = Time.time + 2f;
+        StartCoroutine(windup());
+        
 
     }
 
@@ -118,6 +167,42 @@ public class Bear : MonoBehaviour
 
     }
 
+
+    IEnumerator turn()
+    {
+        while (true)
+        {
+            yield return new WaitForSeconds(1.8f);
+
+            if (playerLoc.position.x > bearLoc.position.x)
+            {
+                yield return new WaitForSeconds(1.5f);
+                transform.localScale = new Vector3(4, 4, 4);
+                faceRight = true;
+
+            }
+            else
+            {
+                yield return new WaitForSeconds(1.5f);
+                transform.localScale = new Vector3(-4, 4, 4);
+                faceRight = false;
+            }
+
+
+            
+
+
+        }
+    }
+
+    IEnumerator windup()
+    {
+        yield return new WaitForSeconds(1f);
+
+        LaunchAttack(attackColliders[0]);
+        animator.Play("bearBrawl2");
+
+    }
 
 
 
