@@ -11,5 +11,7 @@ public class SceneInputHandler : MonoBehaviour
             SceneManager.LoadScene(0);
 
         }
+
+      
     }
 }

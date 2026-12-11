@@ -12,6 +12,7 @@ public class Inventory : MonoBehaviour
     
     [SerializeField] public List<GameObject> ownedItems;
     [SerializeField] public List<GameObject> equippedBuffs;
+    [SerializeField] Scene scene;
 
     //Scene InventoryScene = SceneManager.GetSceneByName("inventory_UI");
     
@@ -19,7 +20,7 @@ public class Inventory : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        scene = SceneManager.GetSceneByName("inventory_UI");
     }
 
     public void CollectItem(GameObject buffItem, Vector3 SpawnPos)
@@ -46,11 +47,11 @@ public class Inventory : MonoBehaviour
 
     private void InstantiateInInventory(GameObject itm, Vector3 spawnPos)
     {
-        SceneManager.LoadScene("inventory_UI");
+        
 
-        GameObject newBuff = Instantiate(itm);
+        //GameObject newBuff = Instantiate(itm, spawnPos, Quaternion.identity);
 
-        SceneManager.MoveGameObjectToScene(newBuff, SceneManager.GetSceneByName("inventory_UI"));
+        SceneManager.MoveGameObjectToScene(Instantiate(itm, spawnPos, Quaternion.identity), SceneManager.GetSceneByName("inventory_UI"));
     }
 
     // Update is called once per frame
