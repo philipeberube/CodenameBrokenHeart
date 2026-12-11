@@ -226,8 +226,24 @@ public class Player : MonoBehaviour, IUpdateStats
                 test = c.gameObject.GetComponent<Rigidbody2D>();
                 test.linearVelocity = new Vector2(test.linearVelocity.x + transform.localScale.x + rb.linearVelocityX, 3 + rb.linearVelocityY);
 
-            }
+            } else if (c.gameObject.CompareTag("Wasp"))
+            {
 
+                Debug.Log("hit!");
+
+                enemyHealth ehp = c.gameObject.GetComponent<enemyHealth>();
+
+                ehp.TakeDamage(1);
+
+                if (ehp.isDead)
+                {
+                    test = c.gameObject.GetComponent<Rigidbody2D>();
+                    test.linearVelocity = new Vector2(test.linearVelocity.x + transform.localScale.x + rb.linearVelocityX, 3 + rb.linearVelocityY);
+
+                }
+                
+
+            }
 
 
         }

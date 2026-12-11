@@ -1,15 +1,17 @@
 using Assets.Scripts.Game_Management_Scripts;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.SceneManagement;
 
 public class Chest : MonoBehaviour
 {
     Collider2D chestCol;
     Inventory inventory;
     //Animator chestOpen;
-
+    Scene uiScene;
     private void Start()
     {
+        uiScene = SceneManager.GetSceneByName("inventory_ui");
         chestCol = GetComponent<Collider2D>();
 
         inventory = GameObject.Find("player").GetComponent<Inventory>();

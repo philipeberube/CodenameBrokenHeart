@@ -11,5 +11,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Forest.unity
     guid: 5c352ec5fc51282498fe4a3dbadf2949
+  - enabled: 1
+    path: Assets/Scenes/inventory_UI.unity
+    guid: dcc60fa432741b147bff44c3c6b228fe
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
