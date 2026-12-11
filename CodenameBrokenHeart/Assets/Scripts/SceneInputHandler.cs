@@ -15,6 +15,7 @@ public class SceneInputHandler : MonoBehaviour
         if(Input.GetKeyDown(KeyCode.C))
         {
             SceneManager.LoadScene(2);
+
         }
 
       
