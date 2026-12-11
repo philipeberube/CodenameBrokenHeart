@@ -1,3 +1,5 @@
+using System.Collections;
+using UnityEditor.Rendering;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -7,10 +9,49 @@ public class SceneInputHandler : MonoBehaviour
 {
 
     [SerializeField] int sceneNumber;
-    
+    [SerializeField] int count = 0;
+    [SerializeField] Camera camera;
+    [SerializeField] int lagtime;
+
+
+    private void Start()
+    {
+        
+        
+            
+            SceneManager.LoadScene(2,LoadSceneMode.Additive);
+
+
+        StartCoroutine(getCam());
+
+        
+
+        
+
+    }
+
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape)) 
+
+       // if (count == 0)
+        //{
+
+
+          //  camera = Camera.main;
+
+
+            
+           // count++;
+           // SceneManager.SetActiveScene(SceneManager.GetSceneByName("Forest"));
+            //camera.enabled = false;
+            
+            
+       // }
+
+
+
+
+        if (Input.GetKeyDown(KeyCode.Escape))
         {
             SceneManager.LoadScene(0);
 
@@ -18,18 +59,39 @@ public class SceneInputHandler : MonoBehaviour
 
         if(Input.GetKeyDown(KeyCode.C))
         {
-            if (sceneNumber == 1)
+
+
+            if (camera.enabled)
             {
-                SceneManager.LoadScene(2);
+                camera.enabled = false;
             }
             else
             {
-                SceneManager.LoadScene(1);
+                camera.enabled = true;
             }
 
-            
+
+
         }
 
-      
+
+        
+
+
+
     }
+
+
+
+
+    private IEnumerator getCam()
+    {
+        yield return new WaitForSeconds(lagtime);
+
+
+        camera = Camera.main;
+        camera.enabled = false;
+    }
+
+
 }
