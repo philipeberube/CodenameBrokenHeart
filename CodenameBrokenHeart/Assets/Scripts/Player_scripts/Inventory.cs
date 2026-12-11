@@ -59,8 +59,9 @@ public class Inventory : MonoBehaviour
     private void InstantiateInInventory(GameObject itm, Vector3 spawnPos)
     {
         //GameObject newBuff = Instantiate(itm, spawnPos, Quaternion.identity);
-
-        SceneManager.MoveGameObjectToScene(Instantiate(itm, spawnPos, Quaternion.identity), SceneManager.GetSceneByName("inventory_UI"));
+        SceneManager.LoadSceneAsync("inventory_UI");
+        GameObject newItm = Instantiate(itm, spawnPos, Quaternion.identity);
+        SceneManager.MoveGameObjectToScene(newItm, SceneManager.GetSceneByName("inventory_UI"));
     }
 
     // Update is called once per frame
