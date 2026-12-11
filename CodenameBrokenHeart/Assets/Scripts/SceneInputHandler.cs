@@ -21,7 +21,7 @@ public class SceneInputHandler : MonoBehaviour
         
         
             
-            SceneManager.LoadScene(2,LoadSceneMode.Additive);
+            SceneManager.LoadSceneAsync(2,LoadSceneMode.Additive);
 
 
         StartCoroutine(getCam());
@@ -59,6 +59,7 @@ public class SceneInputHandler : MonoBehaviour
 
         }
 
+
         if(Input.GetKeyDown(KeyCode.C))
         {
 
@@ -73,7 +74,7 @@ public class SceneInputHandler : MonoBehaviour
             {
                 camera.enabled = true;
 
-                Time.timeScale = 0f;
+                Time.timeScale = 0.01f;
             }
 
 
@@ -92,7 +93,7 @@ public class SceneInputHandler : MonoBehaviour
         if (!isMainMenuOpen)
         {
             SceneManager.LoadScene(0, LoadSceneMode.Additive);
-            Time.timeScale = 0f; // Optional: pauses gameplay while browsing
+            Time.timeScale = 0.01f; // Optional: pauses gameplay while browsing
             isMainMenuOpen = true;
                 
         }

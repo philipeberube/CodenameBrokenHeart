@@ -71,8 +71,8 @@ public class Inventory : MonoBehaviour
         camera.enabled = true;
         Time.timeScale = 0f;
 
-        GameObject newItm = Instantiate(itm, spawnPos, Quaternion.identity);
-        SceneManager.MoveGameObjectToScene(newItm, SceneManager.GetSceneByName("inventory_UI"));
+        Instantiate<GameObject>(itm, spawnPos, Quaternion.identity);
+        //SceneManager.MoveGameObjectToScene(newItm, SceneManager.GetSceneByName("inventory_UI"));
     }
 
     // Update is called once per frame
@@ -91,4 +91,6 @@ public class Inventory : MonoBehaviour
         camera = GetComponent<SceneInputHandler>().camera;
 
     }
+
+    
 }

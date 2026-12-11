@@ -1,3 +1,6 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -9,9 +12,14 @@ public class DraggableObj : MonoBehaviour
     public bool isDrag;
     [SerializeField] public Vector3 ogPos;
     [SerializeField] DropZoneObjectHandler dropZoneHandler;
+    [SerializeField] GameObject player;
 
     void Awake()
     {
+
+        dropZoneHandler = GetComponent<DropZoneObjectHandler>();
+        player = GameObject.Find("player");
+
         GetMousePos();
 
     }
@@ -56,6 +64,21 @@ public class DraggableObj : MonoBehaviour
 
         Debug.Log($"IsDrag = {isDrag}");
 
+        if (dropZoneHandler.CheckValidDrop())
+        {
+            ogPos = gameObject.transform.position;
+            GameObject.Find("player").GetComponent<Inventory>().EquipItem(gameObject);
+            Debug.Log("Collision was triggered and read as valid");
+        }
+        else
+        {
+            this.gameObject.transform.position = ogPos;
+            Debug.Log("collision triggered but not seen as valid");
+        }
+
+
+
+
     }
     
 /*    public void OnTriggerEnter2D(Collider2D other)
@@ -67,6 +90,9 @@ public class DraggableObj : MonoBehaviour
 
 
     //problem is OnTriggerEnter is Called before onMouseUp()
+    
+    
+    /*
     private void OnTriggerEnter2D(Collider2D collision)
     {
         Debug.Log("OnTriggerStay2D sucessfully called");
@@ -95,10 +121,21 @@ public class DraggableObj : MonoBehaviour
             //this.gameObject.transform.position = ogPos;
         }
     }
+
+
+
+    */
     public void OnTriggerExit2D(Collider2D other)
     {
-        GameObject.FindGameObjectWithTag("Player").GetComponent<Inventory>().UnequipItem(gameObject);
+        player.GetComponent<Inventory>().UnequipItem(gameObject);
         //this.gameObject.transform.position = ogPos;
 
     }
+
+
+
+
+
+    
+
 }

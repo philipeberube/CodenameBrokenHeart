@@ -228,6 +228,7 @@ MonoBehaviour:
   isDrag: 0
   ogPos: {x: 0, y: 0, z: 0}
   dropZoneHandler: {fileID: 681822859892064040}
+  player: {fileID: 0}
 --- !u!114 &681822859892064040
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -241,6 +242,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DropZoneObjectHandler
   col: {fileID: 616369197859556314}
+  cols: []
 --- !u!114 &1465639734240718079
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -6,16 +6,19 @@ using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
 using Unity.Collections;
 using System.Reflection.Metadata.Ecma335;
+using System.Collections.Generic;
 
 
 public class DropZoneObjectHandler : MonoBehaviour
 {
     //applied to draggable object- will read if oppsosing colider is a valid zone
     [SerializeField] public Collider2D col;
+    [SerializeField] public List<Collider2D> cols;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void Awake()
     {
+        col = GetComponent<Collider2D>();
         
         
     }
@@ -36,9 +39,12 @@ public class DropZoneObjectHandler : MonoBehaviour
     private Collider2D GetSingleCol()
     {
         //revist
-        if(this.col.GetContactColliders(ContactFilter2D.noFilter, Allocator.Temp).Length == 1 )
+
+        cols = col.GetContactColliders(ContactFilter2D.noFilter, Allocator.Temp).ToList();
+
+        if (cols.Count == 1 )
         {
-            return this.col.GetContactColliders(ContactFilter2D.noFilter, Allocator.Temp)[0];
+            return cols[0];
         }
         else
         {
@@ -63,11 +69,13 @@ public class DropZoneObjectHandler : MonoBehaviour
                 return false;
             }
         }
-        else
+        else if (objCol  == null)
         {
             Debug.Log("touching multiple colliders");
             return false;
         }
+
+        return false;
             //gameObject.CompareTag("DropZone") && CheckTouchingCollider())
 
     }

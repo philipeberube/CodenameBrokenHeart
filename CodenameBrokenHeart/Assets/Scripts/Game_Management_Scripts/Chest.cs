@@ -35,12 +35,18 @@ public class Chest : MonoBehaviour
 
     private void Update()
     {
+
+        /*
         //Debug.Log("F pressed. Player in range: " + playerInRange);
         if (Input.GetKeyDown(interactKey) && playerInRange && !opened)
         {
-            opened = true;
+            
             OpenChest();
         }
+
+
+
+        */
     }
 
     void OpenChest()
@@ -69,8 +75,9 @@ public class Chest : MonoBehaviour
 
     private void OnTriggerStay2D(Collider2D collision)
     {
-        if(Input.GetKeyDown(KeyCode.F))
+        if(Input.GetKeyDown(KeyCode.F) && !opened)
         {
+            opened = true;
             Debug.Log("collision and input detected");
             OpenChest();
         }

@@ -19,6 +19,7 @@ public class PlayerBuffApplicationHandler : MonoBehaviour
         
 
         player = GameObject.Find("player").GetComponent<Player>();
+        inventory = player.gameObject.GetComponent<Inventory>();
 
         SetBonuses();
         
