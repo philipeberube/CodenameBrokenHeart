@@ -285,8 +285,8 @@ Transform:
   m_GameObject: {fileID: 131467959}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.107163705, w: 0.9942414}
-  m_LocalPosition: {x: 75.24, y: 38.172, z: 0}
-  m_LocalScale: {x: 0.39751402, y: 0.5475666, z: 0.44247812}
+  m_LocalPosition: {x: 78.125, y: 37.353, z: 0}
+  m_LocalScale: {x: 1.0643278, y: 1.4660876, z: 1.1847174}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -437,7 +437,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 1
+  orthographic size: 3
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -599,8 +599,8 @@ Transform:
   m_GameObject: {fileID: 1018140160}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 75.11, y: 38.372, z: 0}
-  m_LocalScale: {x: 0.44247812, y: 0.44247812, z: 0.44247812}
+  m_LocalPosition: {x: 77.778, y: 37.889, z: 0}
+  m_LocalScale: {x: 1.1847174, y: 1.1847174, z: 1.1847174}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -781,8 +781,8 @@ Transform:
   m_GameObject: {fileID: 1030214513}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 75.07, y: 38.28, z: 0}
-  m_LocalScale: {x: 0.44247812, y: 0.44247812, z: 0.44247812}
+  m_LocalPosition: {x: 77.67, y: 37.643, z: 0}
+  m_LocalScale: {x: 1.1847174, y: 1.1847174, z: 1.1847174}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1019,7 +1019,7 @@ GameObject:
   - component: {fileID: 1416278215}
   - component: {fileID: 1416278214}
   m_Layer: 0
-  m_Name: Triangle
+  m_Name: Bg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1095,7 +1095,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.11177943, w: -0.99373305}
   m_LocalPosition: {x: 73.52, y: 38.66, z: 0}
-  m_LocalScale: {x: 0.40409908, y: 0.51099944, z: 0.40409908}
+  m_LocalScale: {x: 1.0819591, y: 1.3681805, z: 1.0819591}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
