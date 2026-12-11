@@ -1,5 +1,6 @@
 using Assets.Scripts.Basic_Stat_scripts;
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -179,23 +180,30 @@ public class Player : MonoBehaviour, IUpdateStats
         {
             animator.Play("BrawlIdle");
             isTransitionMuted = true;
-            nextAnimOcc = Time.time + 0.5f;
-            LaunchAttack(attackColliders[0]);
+            nextAnimOcc = Time.time + 0.65f;
+
+            StartCoroutine(brawlIdleWind());
+            
         }
         else if (isGrounded)
         {
             animator.Play("brawl");
             isTransitionMuted = true;
-            nextAnimOcc = Time.time + 0.5f;
-            LaunchAttack(attackColliders[1]);
+            nextAnimOcc = Time.time + 0.65f;
+
+            StartCoroutine(brawlWind());
+
+            
         }
         else
         {
 
             animator.Play("aerialbrawl");
             isTransitionMuted = true;
-            nextAnimOcc = Time.time + 0.5f;
-            LaunchAttack(attackColliders[2]);
+            nextAnimOcc = Time.time + 0.65f;
+
+            StartCoroutine(brawlAirWind());
+
 
         }
 
@@ -253,6 +261,35 @@ public class Player : MonoBehaviour, IUpdateStats
     public void RecalculateStat()
     {
         this.actualSpeed = this.speed + this.inventory.speedBonus;
+    }
+
+
+
+    private IEnumerator brawlIdleWind()
+    {
+        yield return new WaitForSeconds(0.25f);
+        animator.Play("BrawlIdle2");
+        LaunchAttack(attackColliders[0]);
+        yield return null;
+
+    }
+
+    private IEnumerator brawlWind()
+    {
+        yield return new WaitForSeconds(0.25f);
+        animator.Play("brawl2");
+        LaunchAttack(attackColliders[1]);
+        yield return null;
+
+    }
+
+    private IEnumerator brawlAirWind()
+    {
+        yield return new WaitForSeconds(0.25f);
+        animator.Play("aerialbrawl2");
+        LaunchAttack(attackColliders[2]);
+        yield return null;
+
     }
 
 

@@ -12,6 +12,7 @@ TagManager:
   - Bear
   - invcam
   - Obstacle
+  - Hitbox
   layers:
   - Default
   - TransparentFX
