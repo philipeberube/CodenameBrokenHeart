@@ -18,6 +18,8 @@ public class Chest : MonoBehaviour
     [SerializeField] GameObject speedShard;
     [SerializeField] GameObject damageShard;
 
+    [SerializeField] bool opened = false;
+
 
     private void Start()
     {
@@ -34,8 +36,9 @@ public class Chest : MonoBehaviour
     private void Update()
     {
         //Debug.Log("F pressed. Player in range: " + playerInRange);
-        if (Input.GetKeyDown(interactKey) && playerInRange)
+        if (Input.GetKeyDown(interactKey) && playerInRange && !opened)
         {
+            opened = true;
             OpenChest();
         }
     }

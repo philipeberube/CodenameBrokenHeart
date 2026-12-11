@@ -1419,7 +1419,7 @@ Transform:
   m_GameObject: {fileID: 221892480}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -240, y: -3.62, z: -10}
+  m_LocalPosition: {x: -235, y: -3.62, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -59096,7 +59096,7 @@ Transform:
   m_GameObject: {fileID: 1312866069}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -240, y: -3.62, z: -10}
+  m_LocalPosition: {x: -235, y: -3.62, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -62252,6 +62252,7 @@ MonoBehaviour:
   healthShard: {fileID: 3705828641891613729, guid: 5028a02a8fac4074c916368d86f8ffd1, type: 3}
   speedShard: {fileID: 4916371345369818033, guid: a81eae7bdb163f54e935daddb93c9250, type: 3}
   damageShard: {fileID: 3652677158715543351, guid: 36948283f342ee047a23060398a4aa23, type: 3}
+  opened: 0
 --- !u!61 &1602288281
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -66866,7 +66867,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5144412605895549134, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -240
+      value: -235
       objectReference: {fileID: 0}
     - target: {fileID: 5144412605895549134, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
       propertyPath: m_LocalPosition.y
