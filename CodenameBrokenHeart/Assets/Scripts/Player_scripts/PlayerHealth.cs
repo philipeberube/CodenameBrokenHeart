@@ -12,7 +12,8 @@ public class PlayerHealth : Health, IUpdateStats
 
     public void RecalculateStat()
     {
-        maxHealthTotal = maxHealthTotal + this.gameObject.GetComponent<Player>().inventory.healthBonus;
+        maxHealthTotal = maximumBaseHealth + this.gameObject.GetComponent<Player>().inventory.healthBonus;
+        currentHealth += gameObject.GetComponent<Inventory>().healthBonus;
     }
 
     protected override void Die()
@@ -24,7 +25,7 @@ public class PlayerHealth : Health, IUpdateStats
 
     private void Update()
     {
-        RecalculateStat();
+        
 
         if (currentHealth < 1)
         {

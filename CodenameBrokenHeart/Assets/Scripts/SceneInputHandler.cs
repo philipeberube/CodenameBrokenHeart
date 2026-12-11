@@ -12,6 +12,7 @@ public class SceneInputHandler : MonoBehaviour
     [SerializeField] int count = 0;
     [SerializeField] public Camera camera;
     [SerializeField] int lagtime;
+    
 
     private bool isMainMenuOpen = false;
 
@@ -66,6 +67,7 @@ public class SceneInputHandler : MonoBehaviour
             {
                 camera.enabled = false;
                 Time.timeScale = 1.0f;
+                gameObject.GetComponent<PlayerHealth>().RecalculateStat();
             }
             else
             {
