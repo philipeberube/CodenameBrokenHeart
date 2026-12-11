@@ -16,10 +16,7 @@ public class Chest : MonoBehaviour
 
         inventory = GameObject.Find("player").GetComponent<Inventory>();
 
-        if(Input.GetKeyDown(KeyCode.F) && chestCol.isTrigger)
-        {
-            OpenChest();
-        }
+
     }
 
     void OpenChest()
@@ -32,14 +29,26 @@ public class Chest : MonoBehaviour
 
         switch(RNG.Instance.Next(1,4))
         {
-            case 1: inventory.CollectItem(GameObject.Find("Speed_Buff"), new Vector3(xParameter, 0, yParameter)); break;
+            case 1: inventory.CollectItem(GameObject.Find("Speed_Buff"), new Vector3(xParameter, 0, yParameter));
+                Debug.Log("Speed_buff selected"); break;
 
-            case 2: inventory.CollectItem(GameObject.Find("Health_Shard"), new Vector3(xParameter, 0, yParameter)); break;
+            case 2: inventory.CollectItem(GameObject.Find("Health_Shard"), new Vector3(xParameter, 0, yParameter));
+                Debug.Log("Health buff selected"); break;
 
-            case 3: inventory.CollectItem(GameObject.Find("Damage_Shard"), new Vector3(xParameter, 0, yParameter)); break;
+            case 3: inventory.CollectItem(GameObject.Find("Damage_Shard"), new Vector3(xParameter, 0, yParameter));
+                Debug.Log("dmg buff selected");  break;
         }
-
+        
     }
-    
+
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+        if(Input.GetKeyDown(KeyCode.F))
+        {
+            Debug.Log("collision and input detected");
+            OpenChest();
+        }
+    }
+
 
 }
