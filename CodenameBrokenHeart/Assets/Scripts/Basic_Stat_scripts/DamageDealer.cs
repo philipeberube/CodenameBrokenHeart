@@ -8,8 +8,8 @@ public class DamageDealer : MonoBehaviour
     [SerializeField] public Collider2D dmgCol;
     protected virtual void DealDamage(Collider2D other)
     {
-        Health health = other.gameObject.GetComponent<Health>();
-        health.TakeDamage(RNG.Instance.Next(minDmg, maxDmg + 1));
+        //Health health = other.gameObject.GetComponent<Health>();
+        //health.TakeDamage(RNG.Instance.Next(minDmg, maxDmg + 1));
     }    
     
 
