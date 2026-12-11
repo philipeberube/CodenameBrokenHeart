@@ -57,6 +57,8 @@ public class Health : MonoBehaviour
         if (currentHealth < 1)
         {
             isDead = true;
+            GetComponent<Rigidbody2D>().gravityScale = 1;
+            GetComponent<BoxCollider2D>().isTrigger = true;
         }
 
 

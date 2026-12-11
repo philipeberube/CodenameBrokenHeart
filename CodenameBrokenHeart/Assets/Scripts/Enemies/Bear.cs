@@ -138,26 +138,26 @@ public class Bear : MonoBehaviour
 
     private void LaunchAttack(Collider2D col)
     {
-        Rigidbody2D test;
+        Rigidbody2D playerCorpse;
         Collider2D[] cols = Physics2D.OverlapBoxAll(col.bounds.center, col.bounds.extents * 2, 0, LayerMask.GetMask("Hitbox")); //tofix
         foreach (Collider2D c in cols)
         {
 
             Debug.Log(c.name);
 
-            if (c.gameObject.CompareTag("Player"))
+            if (c.gameObject.CompareTag("Hitbox"))
             {
 
                 Debug.Log("hit player!");
 
-                PlayerHealth php = c.gameObject.GetComponent<PlayerHealth>();
+                PlayerHealth php = c.gameObject.GetComponentInParent<PlayerHealth>();
 
                 php.TakeDamage(1);
 
                 if (php.isDead)
                 {
-                    test = c.gameObject.GetComponent<Rigidbody2D>();
-                    test.linearVelocity = new Vector2(test.linearVelocity.x + transform.localScale.x + rb.linearVelocityX, 3 + rb.linearVelocityY);
+                    playerCorpse = c.gameObject.GetComponentInParent<Rigidbody2D>();
+                    playerCorpse.linearVelocity = new Vector2((playerCorpse.linearVelocity.x + rb.linearVelocityX+7) *transform.localScale.x, 7 + rb.linearVelocityY);
 
                 }
 

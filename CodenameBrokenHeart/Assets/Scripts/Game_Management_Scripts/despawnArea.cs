@@ -10,7 +10,7 @@ public class despawnArea : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("Sloth") || other.gameObject.CompareTag("Wasp"))
+        if (other.gameObject.CompareTag("Sloth") || other.gameObject.CompareTag("Wasp") || other.gameObject.CompareTag("Player") || other.gameObject.CompareTag("Bear"))
         {
             Destroy(other.gameObject);
         }
