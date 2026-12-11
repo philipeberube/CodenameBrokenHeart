@@ -10,7 +10,7 @@ public class SceneInputHandler : MonoBehaviour
 
     [SerializeField] int sceneNumber;
     [SerializeField] int count = 0;
-    [SerializeField] Camera camera;
+    [SerializeField] public Camera camera;
     [SerializeField] int lagtime;
 
 
@@ -64,10 +64,13 @@ public class SceneInputHandler : MonoBehaviour
             if (camera.enabled)
             {
                 camera.enabled = false;
+                Time.timeScale = 1.0f;
             }
             else
             {
                 camera.enabled = true;
+
+                Time.timeScale = 0f;
             }
 
 

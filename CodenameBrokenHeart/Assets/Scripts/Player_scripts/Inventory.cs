@@ -1,4 +1,5 @@
 using NUnit.Framework;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -13,6 +14,9 @@ public class Inventory : MonoBehaviour
     [SerializeField] public List<GameObject> ownedItems;
     [SerializeField] public List<GameObject> equippedBuffs;
     [SerializeField] Scene scene;
+    [SerializeField] int lagtime;
+
+    [SerializeField] Camera camera;
 
     //Scene InventoryScene = SceneManager.GetSceneByName("inventory_UI");
     
@@ -29,6 +33,11 @@ public class Inventory : MonoBehaviour
         {
             Debug.Log("scene not assigned");
         }
+
+        StartCoroutine(getCam2());
+
+        
+
     }
 
     public void CollectItem(GameObject buffItem, Vector3 SpawnPos)
@@ -59,7 +68,9 @@ public class Inventory : MonoBehaviour
     private void InstantiateInInventory(GameObject itm, Vector3 spawnPos)
     {
         //GameObject newBuff = Instantiate(itm, spawnPos, Quaternion.identity);
-        SceneManager.LoadSceneAsync("inventory_UI");
+        camera.enabled = true;
+        Time.timeScale = 0f;
+
         GameObject newItm = Instantiate(itm, spawnPos, Quaternion.identity);
         SceneManager.MoveGameObjectToScene(newItm, SceneManager.GetSceneByName("inventory_UI"));
     }
@@ -68,5 +79,16 @@ public class Inventory : MonoBehaviour
     void Update()
     {
         
+    }
+
+
+
+    private IEnumerator getCam2()
+    {
+        yield return new WaitForSeconds(lagtime+0.5f);
+
+
+        camera = GetComponent<SceneInputHandler>().camera;
+
     }
 }
