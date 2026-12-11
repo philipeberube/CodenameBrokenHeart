@@ -1,4 +1,5 @@
 using Assets.Scripts.Basic_Stat_scripts;
+using Assets.Scripts.Game_Management_Scripts;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -11,11 +12,13 @@ public class PlayerDamageDealer : DamageDealer, IUpdateStats
     void Start()
     {
         player = GetComponent<Player>();
+
+        RecalculateStat();
     }
 
     protected override void OnTriggerEnter2D(Collider2D other)
     {
-        base.OnTriggerEnter2D(other);
+         DealDamage(other, RNG.Instance.Next(minDmg, maxDmgTotal + 1));
     }
     public void RecalculateStat()
     {

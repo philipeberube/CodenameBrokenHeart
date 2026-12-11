@@ -30,29 +30,24 @@ public class PlayerBuffApplicationHandler : MonoBehaviour
     {
 
         //applying the remaining bonuses whhile verifying they arent already there
-        foreach (BuffItem b in inventory.equippedBuffs)
+        foreach (GameObject go in inventory.equippedBuffs)
         {
-                switch (b.type)
-                {
-                    case BuffItemType.HealthBuff:
-                        inventory.healthBonus += Convert.ToInt32(b.buffAmt);
-                        break;
-                    case BuffItemType.SpeedBuff:
-                        inventory.speedBonus += b.buffAmt;
-                        break;
-                    case BuffItemType.DamageBuff:
-                        inventory.damageBonus += Convert.ToInt32(b.buffAmt);
-                        break;
-                }
+            BuffItem b = go.GetComponent<BuffItem>();
+            switch (b.type)
+            {
+                    
+                case BuffItemType.HealthBuff:
+                    inventory.healthBonus += Convert.ToInt32(b.buffAmt);
+                    break;
+                case BuffItemType.SpeedBuff:
+                    inventory.speedBonus += b.buffAmt;
+                    break;
+                case BuffItemType.DamageBuff:
+                    inventory.damageBonus += Convert.ToInt32(b.buffAmt);
+                    break;
+            }
         }
 
-    }
-
-    public void ApplyBonusToStats()
-    {
-        player.health.maxHealthTotal = player.health.maximumBaseHealth + this.inventory.healthBonus;
-        player.speed = player.speed + this.inventory.speedBonus;
-        player.attack.maxDmg = player.health.maximumBaseHealth + this.inventory.damageBonus;
     }
 
     // Update is called once per frame

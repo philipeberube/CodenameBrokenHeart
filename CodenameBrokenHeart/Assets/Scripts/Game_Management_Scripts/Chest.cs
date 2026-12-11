@@ -1,56 +1,43 @@
-using UnityEngine;
-using System.Collections.Generic;
-using System.Text;
 using Assets.Scripts.Game_Management_Scripts;
-using Assets.Scripts.Basic_Stat_scripts;
+using UnityEngine;
+using UnityEngine.Events;
 
 public class Chest : MonoBehaviour
 {
-    [SerializeField] private Animator chestAnimator;
+    Collider2D chestCol;
+    Inventory inventory;
+    //Animator chestOpen;
 
-    [SerializeField] private GameObject[] lootPrefabs;
-    [SerializeField] private KeyCode openChest = KeyCode.V;
-
-    private bool isOpened = false;
-    private bool isPlayerNearby = false;
-
-    private void Update()
+    private void Start()
     {
-        if(isPlayerNearby && !isOpened && Input.GetKeyDown(openChest))
+        chestCol = GetComponent<Collider2D>();
+
+        inventory = GameObject.Find("player").GetComponent<Inventory>();
+
+        if(Input.GetKeyDown(KeyCode.F) && chestCol.isTrigger)
         {
             OpenChest();
         }
     }
 
-    private void OpenChest()
+    void OpenChest()
     {
-        isOpened = true;
-        if (chestAnimator != null)
-            chestAnimator.SetTrigger("Open");
+        // TO DO : insert chest animation here...
 
-        SpawnLoot();
-    }
+        //To spawn the itm in a random spot in a chosen space in the inventory ui scene
+        int xParameter = RNG.Instance.Next(70, 76);
+        int yParameter = RNG.Instance.Next(36, 41);
 
-    private void SpawnLoot() 
-    {
-        if ( lootPrefabs == null || lootPrefabs.Length == 0) return;
-
-        foreach (var item in lootPrefabs) 
+        switch(RNG.Instance.Next(1,4))
         {
-            
-            switch(RNG.Instance.Next(0, 100))
-            {
-                case < 33:
-                    //Inventory.CollectItem(GameObject.Find();
-                    break;
-                case < 66:
-                    break;
-                case < 99:
-                    break;
-                default:
-                    break;
+            case 1: inventory.CollectItem(GameObject.Find("Speed_Buff"), new Vector3(xParameter, 0, yParameter)); break;
 
-            }
+            case 2: inventory.CollectItem(GameObject.Find("Health_Shard"), new Vector3(xParameter, 0, yParameter)); break;
+
+            case 3: inventory.CollectItem(GameObject.Find("Damage_Shard"), new Vector3(xParameter, 0, yParameter)); break;
         }
+
     }
+    
+
 }

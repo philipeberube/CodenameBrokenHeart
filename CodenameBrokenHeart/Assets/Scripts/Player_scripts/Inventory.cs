@@ -1,6 +1,7 @@
 using NUnit.Framework;
-using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Inventory : MonoBehaviour
 {
@@ -9,8 +10,11 @@ public class Inventory : MonoBehaviour
     [SerializeField] public int damageBonus;
     [SerializeField] public float speedBonus;
     
-    [SerializeField] public List<BuffItem> ownedItems;
-    [SerializeField] public List<BuffItem> equippedBuffs;
+    [SerializeField] public List<GameObject> ownedItems;
+    [SerializeField] public List<GameObject> equippedBuffs;
+
+    //Scene InventoryScene = SceneManager.GetSceneByName("inventory_UI");
+    
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -18,15 +22,35 @@ public class Inventory : MonoBehaviour
         
     }
 
-    void CollectItem(BuffItem buffItem)
+    public void CollectItem(GameObject buffItem, Vector3 SpawnPos)
     {
         ownedItems.Add(buffItem);
-        Instantiate(buffItem);
+        
+        InstantiateInInventory(buffItem, SpawnPos);
+        
     }
 
-    void EquipItem(BuffItem buffItem)
+    public void EquipItem(GameObject buffItem)
     {
+        buffItem.GetComponent<BuffItem>().isApplied = true;
+        
         equippedBuffs.Add(buffItem);
+    }
+
+    public void UnequipItem(GameObject buffItem)
+    {
+        equippedBuffs.Remove(buffItem);
+
+        buffItem.GetComponent<BuffItem>().isApplied = true;
+    }
+
+    private void InstantiateInInventory(GameObject itm, Vector3 spawnPos)
+    {
+        SceneManager.LoadScene("inventory_UI");
+
+        GameObject newBuff = Instantiate(itm);
+
+        SceneManager.MoveGameObjectToScene(newBuff, SceneManager.GetSceneByName("inventory_UI"));
     }
 
     // Update is called once per frame

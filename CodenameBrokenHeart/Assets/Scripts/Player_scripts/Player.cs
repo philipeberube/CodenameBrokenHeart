@@ -22,7 +22,7 @@ public class Player : MonoBehaviour, IUpdateStats
 
     [SerializeField] public SpriteRenderer spriteRenderer;
     [SerializeField] public Animator animator;
-    [SerializeField] public float speed = 200f;
+    [SerializeField] public float speed = 5f;
     [SerializeField] public float actualSpeed;
     [SerializeField] public PlayerHealth health;
     [SerializeField] public PlayerDamageDealer attack;
@@ -52,7 +52,7 @@ public class Player : MonoBehaviour, IUpdateStats
         if (Time.time >= nextAnimOcc)
         {
             isTransitionMuted = false;
-            speed = 200f;
+            speed = 5f;
             RecalculateStat();
         }
 
@@ -84,10 +84,9 @@ public class Player : MonoBehaviour, IUpdateStats
 
         if (input2 == 0 && isTransitionMuted)
         {
-            float tempSpeed = actualSpeed ;
+            speed = 3f;
+            RecalculateStat();
             
-            actualSpeed = tempSpeed;
-            //speed = 120f;
         }
 
         if (input == 0 && isGrounded)
@@ -102,11 +101,11 @@ public class Player : MonoBehaviour, IUpdateStats
         {
 
             //changed speed here to actualSpeed: speed is being used as a reference for the base number while actual speed includes bonused
-            rb.linearVelocity = new Vector2(actualSpeed * Time.deltaTime, rb.linearVelocityY);
+            rb.linearVelocity = new Vector2(actualSpeed, rb.linearVelocityY);
         }
         if (Input.GetKey(KeyCode.LeftArrow))
         {
-            rb.linearVelocity = new Vector2(-actualSpeed * Time.deltaTime, rb.linearVelocityY);
+            rb.linearVelocity = new Vector2(-actualSpeed, rb.linearVelocityY);
         }
 
 
@@ -227,8 +226,24 @@ public class Player : MonoBehaviour, IUpdateStats
                 test = c.gameObject.GetComponent<Rigidbody2D>();
                 test.linearVelocity = new Vector2(test.linearVelocity.x + transform.localScale.x + rb.linearVelocityX, 3 + rb.linearVelocityY);
 
-            }
+            } else if (c.gameObject.CompareTag("Wasp"))
+            {
 
+                Debug.Log("hit!");
+
+                enemyHealth ehp = c.gameObject.GetComponent<enemyHealth>();
+
+                ehp.TakeDamage(1);
+
+                if (ehp.isDead)
+                {
+                    test = c.gameObject.GetComponent<Rigidbody2D>();
+                    test.linearVelocity = new Vector2(test.linearVelocity.x + transform.localScale.x + rb.linearVelocityX, 3 + rb.linearVelocityY);
+
+                }
+                
+
+            }
 
 
         }
