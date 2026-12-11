@@ -9,7 +9,10 @@ public class DamageDealer : MonoBehaviour
     protected virtual void DealDamage(Collider2D other, int dmg)
     {
         Health health = other.gameObject.GetComponent<Health>();
-        health.TakeDamage(dmg);
+        if (health != null)
+        {
+            health.TakeDamage(dmg);
+        }
     }    
     
 
