@@ -12,6 +12,8 @@ public class PlayerDamageDealer : DamageDealer, IUpdateStats
     void Start()
     {
         player = GetComponent<Player>();
+
+        RecalculateStat();
     }
 
     protected override void OnTriggerEnter2D(Collider2D other)
