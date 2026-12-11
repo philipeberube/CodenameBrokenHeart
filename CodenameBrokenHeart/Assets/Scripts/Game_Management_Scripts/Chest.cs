@@ -1,4 +1,6 @@
 using Assets.Scripts.Game_Management_Scripts;
+using Unity.VisualScripting;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
@@ -11,6 +13,12 @@ public class Chest : MonoBehaviour
     //Animator chestOpen;
     Scene uiScene;
     private bool playerInRange = false;
+
+    [SerializeField] GameObject healthShard;
+    [SerializeField] GameObject speedShard;
+    [SerializeField] GameObject damageShard;
+
+
     private void Start()
     {
         uiScene = SceneManager.GetSceneByName("inventory_ui");
@@ -42,15 +50,17 @@ public class Chest : MonoBehaviour
 
         switch(RNG.Instance.Next(1,4))
         {
-            case 1: inventory.CollectItem(GameObject.Find("Speed_Buff"), new Vector3(xParameter, 0, yParameter));
+            case 1: inventory.CollectItem(speedShard, new Vector3(xParameter, yParameter, 0));
                 Debug.Log("Speed_buff selected"); break;
 
-            case 2: inventory.CollectItem(GameObject.Find("Health_Shard"), new Vector3(xParameter, 0, yParameter));
+            case 2: inventory.CollectItem(healthShard, new Vector3(xParameter, yParameter, 0));
                 Debug.Log("Health buff selected"); break;
 
-            case 3: inventory.CollectItem(GameObject.Find("Damage_Shard"), new Vector3(xParameter, 0, yParameter));
+            case 3: inventory.CollectItem(damageShard, new Vector3(xParameter, yParameter, 0));
                 Debug.Log("dmg buff selected");  break;
         }
+        
+
         
     }
 

@@ -61495,7 +61495,7 @@ GameObject:
   - component: {fileID: 1602288280}
   - component: {fileID: 1602288281}
   m_Layer: 0
-  m_Name: chest
+  m_Name: chest (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -61588,6 +61588,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c2ae988c8d2efd4b84fbb7279dddbaa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chest
+  healthShard: {fileID: 3705828641891613729, guid: 5028a02a8fac4074c916368d86f8ffd1, type: 3}
+  speedShard: {fileID: 4916371345369818033, guid: a81eae7bdb163f54e935daddb93c9250, type: 3}
+  damageShard: {fileID: 3652677158715543351, guid: 36948283f342ee047a23060398a4aa23, type: 3}
 --- !u!61 &1602288281
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -65921,6 +65924,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 410384655}
     m_Modifications:
+    - target: {fileID: -8172016149527500328, guid: 860689c8125cfdb4da0fdf44073a3a77, type: 3}
+      propertyPath: speedShard
+      value: 
+      objectReference: {fileID: 4916371345369818033, guid: a81eae7bdb163f54e935daddb93c9250, type: 3}
+    - target: {fileID: -8172016149527500328, guid: 860689c8125cfdb4da0fdf44073a3a77, type: 3}
+      propertyPath: damageShard
+      value: 
+      objectReference: {fileID: 3652677158715543351, guid: 36948283f342ee047a23060398a4aa23, type: 3}
+    - target: {fileID: -8172016149527500328, guid: 860689c8125cfdb4da0fdf44073a3a77, type: 3}
+      propertyPath: healthShard
+      value: 
+      objectReference: {fileID: 3705828641891613729, guid: 5028a02a8fac4074c916368d86f8ffd1, type: 3}
     - target: {fileID: 4988707838274660469, guid: 860689c8125cfdb4da0fdf44073a3a77, type: 3}
       propertyPath: m_Name
       value: chest (1)
