@@ -5,6 +5,9 @@ public class PlayerHealth : Health, IUpdateStats
 {
     [SerializeField] public int maxHealthTotal; //Max health + buffs
 
+    int prevhpb = 0;
+    int curhpb = 0;
+
     public void Heal(int healingAmt)
     {
         currentHealth += healingAmt;
@@ -12,8 +15,18 @@ public class PlayerHealth : Health, IUpdateStats
 
     public void RecalculateStat()
     {
-        maxHealthTotal = maximumBaseHealth + this.gameObject.GetComponent<Player>().inventory.healthBonus;
-        currentHealth += gameObject.GetComponent<Inventory>().healthBonus;
+        curhpb = gameObject.GetComponent<Inventory>().healthBonus;
+
+
+        if (curhpb != prevhpb)
+        {
+            currentHealth += curhpb - prevhpb;
+            prevhpb = curhpb;
+        }
+        
+
+
+            
     }
 
     protected override void Die()

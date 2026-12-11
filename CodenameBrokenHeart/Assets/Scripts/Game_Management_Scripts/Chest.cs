@@ -51,23 +51,32 @@ public class Chest : MonoBehaviour
 
     void OpenChest()
     {
+        
+        for (int i = 0; i<3 ; i++)
+        {
+            int xParameter = RNG.Instance.Next(70, 76);
+            int yParameter = RNG.Instance.Next(36, 41);
+
+            switch (RNG.Instance.Next(1, 4))
+            {
+                case 1:
+                    inventory.CollectItem(speedShard, new Vector3(xParameter, yParameter, 0));
+                    Debug.Log("Speed_buff selected"); break;
+
+                case 2:
+                    inventory.CollectItem(healthShard, new Vector3(xParameter, yParameter, 0));
+                    Debug.Log("Health buff selected"); break;
+
+                case 3:
+                    inventory.CollectItem(damageShard, new Vector3(xParameter, yParameter, 0));
+                    Debug.Log("dmg buff selected"); break;
+            }
+        }
+        
         // TO DO : insert chest animation here...
 
         //To spawn the itm in a random spot in a chosen space in the inventory ui scene
-        int xParameter = RNG.Instance.Next(70, 76);
-        int yParameter = RNG.Instance.Next(36, 41);
-
-        switch(RNG.Instance.Next(1,4))
-        {
-            case 1: inventory.CollectItem(speedShard, new Vector3(xParameter, yParameter, 0));
-                Debug.Log("Speed_buff selected"); break;
-
-            case 2: inventory.CollectItem(healthShard, new Vector3(xParameter, yParameter, 0));
-                Debug.Log("Health buff selected"); break;
-
-            case 3: inventory.CollectItem(damageShard, new Vector3(xParameter, yParameter, 0));
-                Debug.Log("dmg buff selected");  break;
-        }
+        
         
 
         

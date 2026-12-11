@@ -13,6 +13,7 @@ TagManager:
   - invcam
   - Obstacle
   - Hitbox
+  - nodrop
   layers:
   - Default
   - TransparentFX

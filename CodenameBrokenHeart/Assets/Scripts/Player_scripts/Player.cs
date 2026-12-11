@@ -242,7 +242,7 @@ public class Player : MonoBehaviour, IUpdateStats
 
                 enemyHealth ehp = c.gameObject.GetComponent<enemyHealth>();
 
-                ehp.TakeDamage(1);
+                ehp.TakeDamage(1 + inventory.damageBonus);
 
                 if (ehp.isDead)
                 {
@@ -258,7 +258,7 @@ public class Player : MonoBehaviour, IUpdateStats
 
                 enemyHealth ehp = c.gameObject.GetComponentInParent<enemyHealth>();
 
-                ehp.TakeDamage(1);
+                ehp.TakeDamage(1+inventory.damageBonus);
 
                 if (ehp.isDead)
                 {
@@ -275,7 +275,7 @@ public class Player : MonoBehaviour, IUpdateStats
 
     public void RecalculateStat()
     {
-        this.actualSpeed = this.speed + this.inventory.speedBonus;
+        actualSpeed = speed + inventory.speedBonus;
     }
 
 

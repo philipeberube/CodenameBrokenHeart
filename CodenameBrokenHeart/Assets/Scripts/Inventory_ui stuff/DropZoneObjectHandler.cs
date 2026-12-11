@@ -1,12 +1,13 @@
+using NUnit.Framework.Internal;
 using System;
+using System.Collections.Generic;
 using System.Linq;
+using System.Reflection.Metadata.Ecma335;
+using Unity.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
-using Unity.Collections;
-using System.Reflection.Metadata.Ecma335;
-using System.Collections.Generic;
 
 
 public class DropZoneObjectHandler : MonoBehaviour
@@ -53,35 +54,48 @@ public class DropZoneObjectHandler : MonoBehaviour
     }
     public bool CheckValidDrop()
     {
-        Debug.Log("Verifying valid drop");
-        Collider2D objCol = GetSingleCol();
-
-        if (objCol != null)
+        Collider2D[] cols = Physics2D.OverlapBoxAll(col.bounds.center, col.bounds.extents * 2, 0); //tofix
+        foreach (Collider2D c in cols)
         {
-            if (objCol.gameObject.CompareTag("DropZone"))
+
+            Debug.Log(c.name);
+
+            if (c.gameObject.CompareTag("nodrop") && c != col)
             {
-                Debug.Log("dropzone is valid");
-                return true;
-            }
-            else
-            {
-                Debug.Log("Not touching dropZone");
+
+                Debug.Log("nodrop!");
                 return false;
+
             }
-        }
-        else if (objCol  == null)
-        {
-            Debug.Log("touching multiple colliders");
-            return false;
+            
+
+
         }
 
+        foreach (Collider2D c in cols)
+        {
+
+            Debug.Log(c.name);
+
+            if (c.gameObject.CompareTag("DropZone"))
+            {
+
+                Debug.Log("dropzone!");
+                return true;
+
+            }
+
+
+
+        }
         return false;
-            //gameObject.CompareTag("DropZone") && CheckTouchingCollider())
+
+        //gameObject.CompareTag("DropZone") && CheckTouchingCollider())
 
     }
 
 
- 
+
 
 
 }
