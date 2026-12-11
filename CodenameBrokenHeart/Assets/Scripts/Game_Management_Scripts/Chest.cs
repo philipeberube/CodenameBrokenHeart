@@ -7,16 +7,29 @@ public class Chest : MonoBehaviour
 {
     Collider2D chestCol;
     Inventory inventory;
+    private KeyCode interactKey = KeyCode.F;
     //Animator chestOpen;
     Scene uiScene;
+    private bool playerInRange = false;
     private void Start()
     {
         uiScene = SceneManager.GetSceneByName("inventory_ui");
         chestCol = GetComponent<Collider2D>();
 
-        inventory = GameObject.Find("player").GetComponent<Inventory>();
+        GameObject playerObj = GameObject.Find("player");
+        if (playerObj != null)
+        {
+            inventory = playerObj.GetComponent<Inventory>();
+        }
+    }
 
-
+    private void Update()
+    {
+        Debug.Log("F pressed. Player in range: " + playerInRange);
+        if (Input.GetKeyDown(interactKey) && playerInRange)
+        {
+            OpenChest();
+        }
     }
 
     void OpenChest()
@@ -50,5 +63,12 @@ public class Chest : MonoBehaviour
         }
     }
 
+    void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            playerInRange = false;
+        }
+    }
 
 }
