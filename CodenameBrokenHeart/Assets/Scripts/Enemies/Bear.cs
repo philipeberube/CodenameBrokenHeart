@@ -17,6 +17,7 @@ public class Bear : MonoBehaviour
     float nextAnimOcc = 0f;
     [SerializeField] public bool isTransitionMuted = false;
     Animator animator;
+    enemyHealth ehp;
 
     bool faceRight = true;
 
@@ -31,6 +32,7 @@ public class Bear : MonoBehaviour
         animator = GetComponent<Animator>();
         rb = GetComponent<Rigidbody2D>();
         bearLoc = GetComponent<Transform>();
+        ehp = GetComponent<enemyHealth>();
 
 
 
@@ -75,11 +77,11 @@ public class Bear : MonoBehaviour
 
         float distanceToPlayer = Vector2.Distance(bearLoc.position, playerLoc.position);
 
-        if (distanceToPlayer < range && isTransitionMuted == false)
+        if (distanceToPlayer < range && isTransitionMuted == false && !ehp.isDead)
         {
             attack();
         }
-        else if (!isTransitionMuted)
+        else if (!isTransitionMuted && !ehp.isDead)
         {
             move();
         }
@@ -200,8 +202,12 @@ public class Bear : MonoBehaviour
     {
         yield return new WaitForSeconds(1f);
 
-        LaunchAttack(attackColliders[0]);
-        animator.Play("bearBrawl2");
+        if (!ehp.isDead)
+        {
+            LaunchAttack(attackColliders[0]);
+            animator.Play("bearBrawl2");
+        }
+        
 
     }
 

@@ -251,6 +251,20 @@ public class Player : MonoBehaviour, IUpdateStats
                 }
                 
 
+            } else if (c.gameObject.CompareTag("Bear"))
+            {
+                Debug.Log("hit!");
+
+                enemyHealth ehp = c.gameObject.GetComponentInParent<enemyHealth>();
+
+                ehp.TakeDamage(1);
+
+                if (ehp.isDead)
+                {
+                    test = c.gameObject.GetComponentInParent<Rigidbody2D>();
+                    test.linearVelocity = new Vector2(test.linearVelocity.x + transform.localScale.x + rb.linearVelocityX, 3 + rb.linearVelocityY);
+
+                }
             }
 
 
