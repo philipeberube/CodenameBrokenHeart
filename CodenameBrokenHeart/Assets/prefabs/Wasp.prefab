@@ -214,7 +214,7 @@ MonoBehaviour:
   viewDistance: 10
   obstacleMask:
     serializedVersion: 2
-    m_Bits: 8
+    m_Bits: 136
 --- !u!114 &5808693286951784588
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -227,7 +227,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 387641f220ff3f246a01f481573ad1b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::enemyHealth
-  maximumHealth: 1
+  maximumBaseHealth: 5
   currentHealth: 0
   isDead: 0
   onDeath:

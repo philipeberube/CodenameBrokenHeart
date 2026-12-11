@@ -27,6 +27,10 @@ public class Wasp : MonoBehaviour
 
         StartCoroutine(Shoot());
 
+        player = GameObject.FindWithTag("Player").GetComponent<Player>();
+        playerLoc = player.GetComponent<Transform>();
+
+
     }
 
     // Update is called once per frame
