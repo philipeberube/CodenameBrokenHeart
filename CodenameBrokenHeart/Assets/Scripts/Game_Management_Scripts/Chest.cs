@@ -1,6 +1,7 @@
 using Assets.Scripts.Game_Management_Scripts;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.SceneManagement;
 
 public class Chest : MonoBehaviour
 {
@@ -8,18 +9,20 @@ public class Chest : MonoBehaviour
     Inventory inventory;
     private KeyCode interactKey = KeyCode.F;
     //Animator chestOpen;
-    private bool playerInRange = false;
-
+    Scene uiScene;
     private void Start()
     {
+        uiScene = SceneManager.GetSceneByName("inventory_ui");
+        chestCol = GetComponent<Collider2D>();
+
         GameObject playerObj = GameObject.Find("player");
         if (playerObj != null)
         {
             inventory = playerObj.GetComponent<Inventory>();
         }
-        
     }
-    private void update()
+
+    private void Update()
     {
         Debug.Log("F pressed. Player in range: " + playerInRange);
         if (Input.GetKeyDown(interactKey) && playerInRange)
@@ -38,19 +41,24 @@ public class Chest : MonoBehaviour
 
         switch(RNG.Instance.Next(1,4))
         {
-            case 1: inventory.CollectItem(GameObject.Find("Speed_Buff"), new Vector3(xParameter, yParameter, 0 )); Debug.Log("Speed_Buff"); break;
+            case 1: inventory.CollectItem(GameObject.Find("Speed_Buff"), new Vector3(xParameter, 0, yParameter));
+                Debug.Log("Speed_buff selected"); break;
 
-            case 2: inventory.CollectItem(GameObject.Find("Health_Shard"), new Vector3(xParameter, yParameter, 0)); Debug.Log("Health_Shard"); break;
+            case 2: inventory.CollectItem(GameObject.Find("Health_Shard"), new Vector3(xParameter, 0, yParameter));
+                Debug.Log("Health buff selected"); break;
 
-            case 3: inventory.CollectItem(GameObject.Find("Damage_Shard"), new Vector3(xParameter, yParameter, 0)); Debug.Log("Damage_Shard"); break;
+            case 3: inventory.CollectItem(GameObject.Find("Damage_Shard"), new Vector3(xParameter, 0, yParameter));
+                Debug.Log("dmg buff selected");  break;
         }
-
+        
     }
-    void OnTriggerEnter2D(Collider2D other)
+
+    private void OnTriggerStay2D(Collider2D collision)
     {
-        if (other.CompareTag("Player"))
+        if(Input.GetKeyDown(KeyCode.F))
         {
-            playerInRange = true;
+            Debug.Log("collision and input detected");
+            OpenChest();
         }
     }
 

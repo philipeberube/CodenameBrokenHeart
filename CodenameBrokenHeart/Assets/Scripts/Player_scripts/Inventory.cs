@@ -21,34 +21,43 @@ public class Inventory : MonoBehaviour
     void Start()
     {
         scene = SceneManager.GetSceneByName("inventory_UI");
+        if(scene != null)
+        {
+            Debug.Log("scene assigned successfully");
+        }
+        else
+        {
+            Debug.Log("scene not assigned");
+        }
     }
 
     public void CollectItem(GameObject buffItem, Vector3 SpawnPos)
     {
         ownedItems.Add(buffItem);
+        Debug.Log("buff itm added to 'owned items' ");
         
         InstantiateInInventory(buffItem, SpawnPos);
-        
+        Debug.Log("itm instantiated");
     }
 
     public void EquipItem(GameObject buffItem)
     {
         buffItem.GetComponent<BuffItem>().isApplied = true;
-        
+        Debug.Log("item equipped");
+
         equippedBuffs.Add(buffItem);
+
     }
 
     public void UnequipItem(GameObject buffItem)
     {
         equippedBuffs.Remove(buffItem);
 
-        buffItem.GetComponent<BuffItem>().isApplied = true;
+        buffItem.GetComponent<BuffItem>().isApplied = false;
     }
 
     private void InstantiateInInventory(GameObject itm, Vector3 spawnPos)
     {
-        
-
         //GameObject newBuff = Instantiate(itm, spawnPos, Quaternion.identity);
 
         SceneManager.MoveGameObjectToScene(Instantiate(itm, spawnPos, Quaternion.identity), SceneManager.GetSceneByName("inventory_UI"));
