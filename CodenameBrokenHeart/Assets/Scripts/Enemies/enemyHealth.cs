@@ -4,6 +4,7 @@ using UnityEngine.Events;
 public class enemyHealth : Health
 {
     [SerializeField] public int maxHealthTotal; //Max health + buffs
+    
 
     public void Heal(int healingAmt)
     {
@@ -16,7 +17,7 @@ public class enemyHealth : Health
         this.currentHealth -= dmg;
         onTakeDamage.Invoke();
 
-        if (currentHealth == 0)
+        if (currentHealth > 1)
         {
             isDead = true;
             this.GetComponent<Rigidbody2D>().gravityScale = 1;

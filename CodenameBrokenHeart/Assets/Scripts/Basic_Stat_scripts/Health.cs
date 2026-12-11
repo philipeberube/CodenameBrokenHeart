@@ -37,7 +37,7 @@ public class Health : MonoBehaviour
         this.currentHealth -= dmg;
         onTakeDamage.Invoke();
 
-        if (currentHealth == 0)
+        if (currentHealth < 1)
         {
             isDead = true;
             
@@ -54,7 +54,7 @@ public class Health : MonoBehaviour
 
     void Update()
     {
-        if (currentHealth == 0)
+        if (currentHealth < 1)
         {
             isDead = true;
         }

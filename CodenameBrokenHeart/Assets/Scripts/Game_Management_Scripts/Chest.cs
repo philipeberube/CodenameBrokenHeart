@@ -25,7 +25,7 @@ public class Chest : MonoBehaviour
 
     private void Update()
     {
-        Debug.Log("F pressed. Player in range: " + playerInRange);
+        //Debug.Log("F pressed. Player in range: " + playerInRange);
         if (Input.GetKeyDown(interactKey) && playerInRange)
         {
             OpenChest();

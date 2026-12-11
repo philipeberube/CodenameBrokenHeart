@@ -16,8 +16,8 @@ public class DamageDealer : MonoBehaviour
     }    
     
 
-    protected virtual void OnTriggerEnter2D(Collider2D other)
-    {
-        DealDamage(other, RNG.Instance.Next(minDmg, maxDmg + 1));
-    }
+    //protected virtual void OnTriggerEnter2D(Collider2D other)
+    //{
+    //    DealDamage(other, RNG.Instance.Next(minDmg, maxDmg + 1));
+    //}
 }

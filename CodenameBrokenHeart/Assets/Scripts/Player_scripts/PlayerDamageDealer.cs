@@ -16,10 +16,10 @@ public class PlayerDamageDealer : DamageDealer, IUpdateStats
         RecalculateStat();
     }
 
-    protected override void OnTriggerEnter2D(Collider2D other)
-    {
-         DealDamage(other, RNG.Instance.Next(minDmg, maxDmgTotal + 1));
-    }
+    //protected override void OnTriggerEnter2D(Collider2D other)
+    //{
+    //     DealDamage(other, RNG.Instance.Next(minDmg, maxDmgTotal + 1));
+    //}
     public void RecalculateStat()
     {
         this.maxDmgTotal = this.maxDmg + player.inventory.damageBonus;
