@@ -66651,6 +66651,10 @@ PrefabInstance:
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3910382635846380062, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4334081706931127305, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
       propertyPath: m_LocalScale.y
       value: 0.42019963
@@ -66701,6 +66705,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6062360570242039250, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
       propertyPath: lagtime
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6659078566609816014, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
+      propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7241075727964531375, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}

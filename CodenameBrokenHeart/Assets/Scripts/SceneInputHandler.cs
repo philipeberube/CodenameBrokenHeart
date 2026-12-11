@@ -13,6 +13,7 @@ public class SceneInputHandler : MonoBehaviour
     [SerializeField] public Camera camera;
     [SerializeField] int lagtime;
 
+    private bool isMainMenuOpen = false;
 
     private void Start()
     {
@@ -53,7 +54,7 @@ public class SceneInputHandler : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-            SceneManager.LoadScene(0);
+            ToggleMainMenu();
 
         }
 
@@ -78,13 +79,28 @@ public class SceneInputHandler : MonoBehaviour
         }
 
 
-        
+       
 
 
 
     }
 
-
+    public void ToggleMainMenu()
+    {
+        if (!isMainMenuOpen)
+        {
+            SceneManager.LoadScene(0, LoadSceneMode.Additive);
+            Time.timeScale = 0f; // Optional: pauses gameplay while browsing
+            isMainMenuOpen = true;
+                
+        }
+        else
+        {      
+            Time.timeScale = 1f; // Resumes gameplay
+            isMainMenuOpen = false;
+            SceneManager.UnloadSceneAsync(0);
+        }
+    }
 
 
     private IEnumerator getCam()
