@@ -42,13 +42,13 @@ public class Chest : MonoBehaviour
 
         switch(RNG.Instance.Next(1,4))
         {
-            case 1: inventory.CollectItem(GameObject.Find("Speed_Buff"));
+            case 1: inventory.CollectItem(GameObject.Find("Speed_Buff"), new Vector3(xParameter, 0, yParameter));
                 Debug.Log("Speed_buff selected"); break;
 
-            case 2: inventory.CollectItem(GameObject.Find("Health_Shard"));
+            case 2: inventory.CollectItem(GameObject.Find("Health_Shard"), new Vector3(xParameter, 0, yParameter));
                 Debug.Log("Health buff selected"); break;
 
-            case 3: inventory.CollectItem(GameObject.Find("Damage_Shard"));
+            case 3: inventory.CollectItem(GameObject.Find("Damage_Shard"), new Vector3(xParameter, 0, yParameter));
                 Debug.Log("dmg buff selected");  break;
         }
         
