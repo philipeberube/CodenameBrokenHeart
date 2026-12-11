@@ -1,8 +1,12 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+
+
 public class SceneInputHandler : MonoBehaviour
 {
+
+    [SerializeField] int sceneNumber;
     
     void Update()
     {
@@ -14,7 +18,16 @@ public class SceneInputHandler : MonoBehaviour
 
         if(Input.GetKeyDown(KeyCode.C))
         {
-            SceneManager.LoadScene(2);
+            if (sceneNumber == 1)
+            {
+                SceneManager.LoadScene(2);
+            }
+            else
+            {
+                SceneManager.LoadScene(1);
+            }
+
+            
         }
 
       

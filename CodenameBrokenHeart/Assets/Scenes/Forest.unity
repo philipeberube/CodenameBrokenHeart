@@ -65319,33 +65319,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1272317544399307005, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
-      propertyPath: m_Color.b
-      value: 0.1792453
-      objectReference: {fileID: 0}
-    - target: {fileID: 1272317544399307005, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
-      propertyPath: m_Color.g
-      value: 0.4036216
-      objectReference: {fileID: 0}
-    - target: {fileID: 1272317544399307005, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
-      propertyPath: m_Color.r
-      value: 0.7169812
-      objectReference: {fileID: 0}
-    - target: {fileID: 3910382635846380062, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
-      propertyPath: dmgCol
-      value: 
-      objectReference: {fileID: 2555103999889789370}
-    - target: {fileID: 3910382635846380062, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
-      propertyPath: maxDmg
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 3910382635846380062, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
-      propertyPath: minDmg
+    - target: {fileID: 3473602351855560591, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
+      propertyPath: sceneNumber
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3910382635846380062, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
-      propertyPath: m_Enabled
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5144412605895549134, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
       propertyPath: m_LocalPosition.x
@@ -65387,14 +65363,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6659078566609816014, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
-      propertyPath: dmgCol
-      value: 
-      objectReference: {fileID: 2555103999889789370}
-    - target: {fileID: 6659078566609816014, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9089924163639070077, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
       propertyPath: m_Name
       value: player
@@ -65404,11 +65372,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
---- !u!61 &2555103999889789370 stripped
-BoxCollider2D:
-  m_CorrespondingSourceObject: {fileID: 3132593473997732008, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
-  m_PrefabInstance: {fileID: 2555103999889789369}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
