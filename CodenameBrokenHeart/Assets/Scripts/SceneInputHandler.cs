@@ -5,13 +5,13 @@ public class SceneInputHandler : MonoBehaviour
 {    
     
     private bool isInventoryOpen = false;
+    private bool isMainMenuOpen = false;
 
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-            SceneManager.LoadScene(0);
-
+            ToggleMainMenu();
         }
         if (Input.GetKeyDown(KeyCode.C))
         {
@@ -36,5 +36,21 @@ public class SceneInputHandler : MonoBehaviour
             isInventoryOpen = false;
         }
     }
-    
+
+    public void ToggleMainMenu()
+    {
+        if (!isMainMenuOpen)
+        {
+            SceneManager.LoadScene(0, LoadSceneMode.Additive);
+            Time.timeScale = 0f; // Optional: pauses gameplay while browsing
+            isMainMenuOpen = true;
+        }
+        else
+        {
+            SceneManager.UnloadSceneAsync(0);
+            Time.timeScale = 1f; // Resumes gameplay
+            isMainMenuOpen = false;
+        }
+    }
+
 }

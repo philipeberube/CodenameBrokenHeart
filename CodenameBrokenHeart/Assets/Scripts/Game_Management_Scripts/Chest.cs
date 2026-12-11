@@ -6,15 +6,17 @@ public class Chest : MonoBehaviour
 {
     Collider2D chestCol;
     Inventory inventory;
+    public KeyCode interactKey = KeyCode.F;
     //Animator chestOpen;
+    private bool playerInRange = false;
 
     private void Start()
     {
-        chestCol = GetComponent<Collider2D>();
+        
 
         inventory = GameObject.Find("player").GetComponent<Inventory>();
 
-        if(Input.GetKeyDown(KeyCode.F) && chestCol.isTrigger)
+        if(Input.GetKeyDown(interactKey) && playerInRange)
         {
             OpenChest();
         }
@@ -30,14 +32,20 @@ public class Chest : MonoBehaviour
 
         switch(RNG.Instance.Next(1,4))
         {
-            case 1: inventory.CollectItem(GameObject.Find("Speed_Buff"), new Vector3(xParameter, 0, yParameter)); break;
+            case 1: inventory.CollectItem(GameObject.Find("Speed_Buff"), new Vector3(xParameter, yParameter, 0 )); Debug.Log("Speed_Buff"); break;
 
-            case 2: inventory.CollectItem(GameObject.Find("Health_Shard"), new Vector3(xParameter, 0, yParameter)); break;
+            case 2: inventory.CollectItem(GameObject.Find("Health_Shard"), new Vector3(xParameter, yParameter, 0)); Debug.Log("Health_Shard"); break;
 
-            case 3: inventory.CollectItem(GameObject.Find("Damage_Shard"), new Vector3(xParameter, 0, yParameter)); break;
+            case 3: inventory.CollectItem(GameObject.Find("Damage_Shard"), new Vector3(xParameter, yParameter, 0)); Debug.Log("Damage_Shard"); break;
         }
 
     }
-    
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            playerInRange = true;
+        }
+    }
 
 }
