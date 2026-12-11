@@ -67,7 +67,7 @@ public class DraggableObj : MonoBehaviour
 
 
     //problem is OnTriggerEnter is Called before onMouseUp()
-    private void OnTriggerStay2D(Collider2D collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
         Debug.Log("OnTriggerStay2D sucessfully called");
 
@@ -76,8 +76,8 @@ public class DraggableObj : MonoBehaviour
             Debug.Log("Conditions met and looking and the if/else options");
             if (dropZoneHandler.CheckValidDrop())
             {
-                ogPos = this.gameObject.transform.position;
-                GameObject.Find("player").GetComponent<Inventory>().EquipItem(this.gameObject);
+                ogPos = gameObject.transform.position;
+                GameObject.Find("player").GetComponent<Inventory>().EquipItem(gameObject);
                 Debug.Log("Collision was triggered and read as valid");
             }
             else
@@ -97,7 +97,7 @@ public class DraggableObj : MonoBehaviour
     }
     public void OnTriggerExit2D(Collider2D other)
     {
-        GameObject.Find("player").GetComponent<Inventory>().EquipItem(this.gameObject);
+        GameObject.FindGameObjectWithTag("Player").GetComponent<Inventory>().UnequipItem(gameObject);
         //this.gameObject.transform.position = ogPos;
 
     }

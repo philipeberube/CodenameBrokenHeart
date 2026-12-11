@@ -228,7 +228,6 @@ MonoBehaviour:
   isDrag: 0
   ogPos: {x: 0, y: 0, z: 0}
   dropZoneHandler: {fileID: 681822859892064040}
-  buff: {fileID: 0}
 --- !u!114 &681822859892064040
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -256,7 +255,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BuffItem
   buffHandler: {fileID: 811268957341771950}
   id: 0
-  buffAmt: 0.5
+  buffAmt: 1
   dzh: {fileID: 681822859892064040}
   isApplied: 0
   type: 1
