@@ -13,9 +13,10 @@ GameObject:
   - component: {fileID: 2538537331947151320}
   - component: {fileID: 7730003103193597365}
   - component: {fileID: 61785509050279819}
-  m_Layer: 0
+  - component: {fileID: 5333713109476057797}
+  m_Layer: 6
   m_Name: Stinger
-  m_TagString: Sloth
+  m_TagString: Wasp
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -180,3 +181,25 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &5333713109476057797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5512375690146541185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 387641f220ff3f246a01f481573ad1b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::enemyHealth
+  maximumBaseHealth: 1
+  currentHealth: 0
+  isDead: 0
+  onDeath:
+    m_PersistentCalls:
+      m_Calls: []
+  onTakeDamage:
+    m_PersistentCalls:
+      m_Calls: []
+  maxHealthTotal: 0

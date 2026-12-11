@@ -17,11 +17,11 @@ public class enemyHealth : Health
         this.currentHealth -= dmg;
         onTakeDamage.Invoke();
 
-        if (currentHealth > 1)
+        if (currentHealth < 1)
         {
             isDead = true;
-            this.GetComponent<Rigidbody2D>().gravityScale = 1;
-            this.GetComponent<BoxCollider2D>().isTrigger = true;
+            GetComponent<Rigidbody2D>().gravityScale = 1;
+            GetComponent<BoxCollider2D>().isTrigger = true;
 
         }
 

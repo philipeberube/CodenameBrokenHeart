@@ -52,9 +52,11 @@ public class Stinger : MonoBehaviour
     {
             
 
-        if (collision.gameObject.CompareTag("Hitbox"))
+        if (collision.gameObject.CompareTag("Hitbox") && !GetComponent<enemyHealth>().isDead)
         {
             Debug.Log("Hit an enemy!");
+            PlayerHealth playerhealth = collision.gameObject.GetComponent<PlayerHealth>();
+            playerhealth.Heal(-1);
         }
         
 

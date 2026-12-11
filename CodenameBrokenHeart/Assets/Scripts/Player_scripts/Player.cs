@@ -8,7 +8,7 @@ using UnityEngine;
 
 public class Player : MonoBehaviour, IUpdateStats
 {
-    [SerializeField] private float jumpForce = 5f;
+    [SerializeField] private float jumpForce = 6f;
     [SerializeField] private float jumpCooldown = 0f;
     [SerializeField] private float nextJumpOcc = 0f;
     [SerializeField] private float attackCooldown = 0f;

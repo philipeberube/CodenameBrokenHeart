@@ -14,6 +14,7 @@ public class Wasp : MonoBehaviour
     [SerializeField] float viewDistance = 10f;
     [SerializeField] LayerMask obstacleMask;
     private LineRenderer lineRenderer;
+    enemyHealth ehp;
 
 
 
@@ -21,7 +22,7 @@ public class Wasp : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
+        ehp = GetComponent<enemyHealth>();
         lineRenderer = GetComponent<LineRenderer>();
         lineRenderer.positionCount = 2;
 
@@ -78,10 +79,10 @@ public class Wasp : MonoBehaviour
                 yield return new WaitForSeconds(1.9f);
 
                
-                if (canSeePlayer())
+                if (canSeePlayer() && !ehp.isDead)
                 {
 
-                    Debug.Log("yems");
+                    
 
                     Vector3 spawnPosition = new Vector3(transform.position.x, transform.position.y, transform.position.z);
 
