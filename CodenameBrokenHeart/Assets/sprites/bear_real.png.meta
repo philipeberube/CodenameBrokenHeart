@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: c9e7412c325ebe349b4fe284f9247744
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2524430038531445341
+    second: bear_real_0
+  - first:
+      213: 8336353273385736925
+    second: bear_real_1
+  - first:
+      213: -4911609576876642362
+    second: bear_real_2
+  - first:
+      213: 4482902407205214044
+    second: bear_real_3
+  - first:
+      213: 5529458902376729881
+    second: bear_real_4
+  - first:
+      213: 5858369043865349895
+    second: bear_real_5
+  - first:
+      213: -3302924889279956660
+    second: bear_real_6
+  - first:
+      213: -9220760871431657430
+    second: bear_real_7
+  - first:
+      213: -3924664217106490021
+    second: bear_real_8
+  - first:
+      213: -5345860652018918930
+    second: bear_real_9
+  - first:
+      213: 7009929715031799290
+    second: bear_real_10
+  - first:
+      213: -8483728746236448341
+    second: bear_real_11
+  - first:
+      213: 6184330673113032206
+    second: bear_real_12
+  - first:
+      213: 3894359419017216353
+    second: bear_real_13
+  - first:
+      213: 3967450122366223937
+    second: bear_real_14
+  - first:
+      213: 7076291815015491469
+    second: bear_real_15
+  - first:
+      213: -895651195138039416
+    second: bear_real_16
+  - first:
+      213: 7338806664349708605
+    second: bear_real_17
+  - first:
+      213: -5581219902262671939
+    second: bear_real_18
+  - first:
+      213: 4261753445573893507
+    second: bear_real_19
+  - first:
+      213: 1957778068656419477
+    second: bear_real_20
+  - first:
+      213: -5284971320513421093
+    second: bear_real_21
+  - first:
+      213: 5290265183492387655
+    second: bear_real_22
+  - first:
+      213: 1129672578743683284
+    second: bear_real_23
+  - first:
+      213: 500255623992722763
+    second: bear_real_24
+  - first:
+      213: 4483109273116590318
+    second: bear_real_25
+  - first:
+      213: -6357495633951729787
+    second: bear_real_26
+  - first:
+      213: -6868865693873575332
+    second: bear_real_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bear_real_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 315
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d521efabeb3980320800000000000000
+      internalID: 2524430038531445341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 315
+        width: 79
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda525e522da0b370800000000000000
+      internalID: 8336353273385736925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_2
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 315
+        width: 80
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf6cd6dc1576dbb0800000000000000
+      internalID: -4911609576876642362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 315
+        width: 80
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57d538ecf7763e30800000000000000
+      internalID: 4482902407205214044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_4
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 315
+        width: 80
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d494c43959cbc40800000000000000
+      internalID: 5529458902376729881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_5
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 315
+        width: 80
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f2dbe3b9b1d4150800000000000000
+      internalID: 5858369043865349895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_6
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 246
+        width: 78
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49fba61057a922d0800000000000000
+      internalID: -3302924889279956660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_7
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 246
+        width: 80
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28ae7357d6490080800000000000000
+      internalID: -9220760871431657430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_8
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 246
+        width: 79
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d5ea430bac889c0800000000000000
+      internalID: -3924664217106490021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_9
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 246
+        width: 82
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee99ca18f00bfc5b0800000000000000
+      internalID: -5345860652018918930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_10
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 246
+        width: 84
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5fce48fe5484160800000000000000
+      internalID: 7009929715031799290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_11
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 246
+        width: 79
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba17ecd67adb34a80800000000000000
+      internalID: -8483728746236448341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_12
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 183
+        width: 78
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0664703bf723d550800000000000000
+      internalID: 6184330673113032206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_13
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 183
+        width: 82
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161c736224b8b0630800000000000000
+      internalID: 3894359419017216353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_14
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 183
+        width: 78
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14608b7add63f0730800000000000000
+      internalID: 3967450122366223937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_15
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 183
+        width: 75
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87a009f9e9043260800000000000000
+      internalID: 7076291815015491469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_16
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 183
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881a42fbbf10293f0800000000000000
+      internalID: -895651195138039416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_17
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 183
+        width: 76
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3175df47cda8d560800000000000000
+      internalID: 7338806664349708605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_18
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 90
+        width: 71
+        height: 62
+      alignment: 9
+      pivot: {x: 0.41905862, y: 0.47366384}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db50b48c1168b82b0800000000000000
+      internalID: -5581219902262671939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_19
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 89
+        width: 62
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5137905, y: 0.35183272}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d9ab3dd2ac42b30800000000000000
+      internalID: 4261753445573893507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_20
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 89
+        width: 88
+        height: 71
+      alignment: 9
+      pivot: {x: 0.34682882, y: 0.40671635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592f05bd7cc6b2b10800000000000000
+      internalID: 1957778068656419477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_21
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 89
+        width: 65
+        height: 74
+      alignment: 9
+      pivot: {x: 0.41807815, y: 0.38273105}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0aba0c59208a6b0800000000000000
+      internalID: -5284971320513421093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_22
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 89
+        width: 73
+        height: 66
+      alignment: 9
+      pivot: {x: 0.49693403, y: 0.41860753}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7433ea5c72cca6940800000000000000
+      internalID: 5290265183492387655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_23
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 89
+        width: 76
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d84480a9376daf00800000000000000
+      internalID: 1129672578743683284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_24
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 19
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b454afce6d341f600800000000000000
+      internalID: 500255623992722763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_25
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 19
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0cf51a124373e30800000000000000
+      internalID: 4483109273116590318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_26
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 19
+        width: 86
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587d5358763a5c7a0800000000000000
+      internalID: -6357495633951729787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bear_real_27
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 12
+        width: 90
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a6cc25b03eca0a0800000000000000
+      internalID: -6868865693873575332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3248c4989daacfe498262b1dbe54eee8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bear_real_0: 2524430038531445341
+      bear_real_1: 8336353273385736925
+      bear_real_10: 7009929715031799290
+      bear_real_11: -8483728746236448341
+      bear_real_12: 6184330673113032206
+      bear_real_13: 3894359419017216353
+      bear_real_14: 3967450122366223937
+      bear_real_15: 7076291815015491469
+      bear_real_16: -895651195138039416
+      bear_real_17: 7338806664349708605
+      bear_real_18: -5581219902262671939
+      bear_real_19: 4261753445573893507
+      bear_real_2: -4911609576876642362
+      bear_real_20: 1957778068656419477
+      bear_real_21: -5284971320513421093
+      bear_real_22: 5290265183492387655
+      bear_real_23: 1129672578743683284
+      bear_real_24: 500255623992722763
+      bear_real_25: 4483109273116590318
+      bear_real_26: -6357495633951729787
+      bear_real_27: -6868865693873575332
+      bear_real_3: 4482902407205214044
+      bear_real_4: 5529458902376729881
+      bear_real_5: 5858369043865349895
+      bear_real_6: -3302924889279956660
+      bear_real_7: -9220760871431657430
+      bear_real_8: -3924664217106490021
+      bear_real_9: -5345860652018918930
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
