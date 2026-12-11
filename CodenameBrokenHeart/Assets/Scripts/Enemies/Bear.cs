@@ -189,6 +189,7 @@ public class Bear : MonoBehaviour
             }
 
             rb.constraints = RigidbodyConstraints2D.None;
+            rb.constraints = RigidbodyConstraints2D.FreezeRotation;
 
 
 
