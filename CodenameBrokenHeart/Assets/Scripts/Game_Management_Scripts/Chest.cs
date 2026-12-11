@@ -10,6 +10,7 @@ public class Chest : MonoBehaviour
     private KeyCode interactKey = KeyCode.F;
     //Animator chestOpen;
     Scene uiScene;
+    private bool playerInRange = false;
     private void Start()
     {
         uiScene = SceneManager.GetSceneByName("inventory_ui");
