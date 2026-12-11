@@ -1,4 +1,5 @@
 using System.Threading;
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem.EnhancedTouch;
 
@@ -6,6 +7,9 @@ public class BossArenaTrigger : MonoBehaviour
 {
     [SerializeField] GameObject bear;
     int count = 0;
+
+    [SerializeField] CinemachineCamera forestcam;
+    [SerializeField] CinemachineCamera bosscam;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -31,6 +35,9 @@ public class BossArenaTrigger : MonoBehaviour
             Vector3 spawnPosition = new Vector3(245, 4, 0);
 
             Instantiate(bear, spawnPosition, Quaternion.identity);
+
+            forestcam.enabled = false;
+            bosscam.enabled = true;
 
 
         }

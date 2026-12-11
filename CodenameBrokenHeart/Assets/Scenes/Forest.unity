@@ -1419,7 +1419,7 @@ Transform:
   m_GameObject: {fileID: 221892480}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 196.48, y: -3.62, z: -10}
+  m_LocalPosition: {x: -238.47, y: -3.62, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -58942,7 +58942,7 @@ Transform:
   m_GameObject: {fileID: 1312866069}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 196.48, y: -3.62, z: -10}
+  m_LocalPosition: {x: -238.47, y: -3.62, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -61879,7 +61879,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1590557688
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -61887,7 +61887,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1590557686}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f9dfa5b682dcd46bda6128250e975f58, type: 3}
   m_Name: 
@@ -63849,6 +63849,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossArenaTrigger
   bear: {fileID: 5973032085697632401, guid: 7d6d1fb8c1e924944b8a77529482cb3e, type: 3}
+  forestcam: {fileID: 221892482}
+  bosscam: {fileID: 1590557688}
 --- !u!1 &1891729944
 GameObject:
   m_ObjectHideFlags: 0
@@ -66659,7 +66661,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5144412605895549134, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 196.48
+      value: -238.47
       objectReference: {fileID: 0}
     - target: {fileID: 5144412605895549134, guid: 1606b0aa97ea6b64db3fb3be823ef160, type: 3}
       propertyPath: m_LocalPosition.y
